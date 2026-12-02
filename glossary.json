@@ -1,0 +1,8 @@
+{
+  "_help": "Map each game term to the exact name the game shows in each language (switch the game language to look them up). Leave a language empty to keep the English term.",
+  "terms": {
+    "Headquarters": { "ru": "", "lv": "", "hu": "", "es": "", "ko": "" },
+    "Alliance": { "ru": "", "lv": "", "hu": "", "es": "", "ko": "" },
+    "Speed-up": { "ru": "", "lv": "", "hu": "", "es": "", "ko": "" }
+  }
+}
