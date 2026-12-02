@@ -8,7 +8,7 @@ hero:
 ---
 
 :::danger[Servidor 302]
-Nunca saquees a nadie del servidor 302, y nunca espíes ni ataques allí el Sanctuary de otra alianza. [Todas las reglas](/es/alliance/rules/)
+Nunca saquees caravanas ni Covert Operations del servidor 302, y nunca espíes ni ataques allí el Sanctuary de otra alianza. [Todas las reglas](/es/alliance/rules/)
 :::
 
 ## Lee primero

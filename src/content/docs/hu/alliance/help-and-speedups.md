@@ -8,10 +8,10 @@ sidebar:
 Minden alkalommal, amikor építést vagy kutatást indítasz:
 
 1. **Azonnal nyomd meg a segítség gombot** (kézfogás ikon).
-2. **Várj**, amíg a szövetség tagjai segítenek. Minden segítség ingyen csökkenti az időzítőt.
+2. **Várj**, amíg meg nem kapod az összes segítséget, amit kaphatsz. Minden segítség ingyen levesz a hátralévő idő egy százalékát. Hogy hány segítséget kaphatsz, az Alliance Hall szintjétől függ.
 3. **Csak ezután használj gyorsítót** a hátralévő időre.
 
-Ha előbb gyorsítasz, a munka befejeződik, mielőtt bárki segíthetne, és az ingyenes segítségek elvesznek.
+A segítség százalékosan működik. Ha előbb gyorsítasz, kevesebb idő marad, így minden segítség kevesebbet spórol. Ha előbb megvárod az összes segítséget, azzal hozod ki belőlük a legtöbbet.
 
 :::tip
 Segíts te is másoknak. Amikor játszol, nyisd meg a szövetségi segítség képernyőt, és nyomd meg a **Mindenkinek segítek** gombot. Neked semmibe sem kerül.

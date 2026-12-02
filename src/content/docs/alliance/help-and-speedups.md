@@ -8,10 +8,10 @@ sidebar:
 Every time you start a construction or research:
 
 1. **Tap the Help button** (the handshake icon) right away.
-2. **Wait** for alliance members to help. Every help cuts time off the timer, for free.
+2. **Wait** until you have all the helps you can get. Each help cuts a percentage of the remaining time, for free. How many helps you can get depends on your Alliance Hall level.
 3. **Only then use speedups** on the time that is left.
 
-If you use speedups first, the job finishes before anyone can help, and the free helps are wasted.
+Helps work in percentages. If you use speedups first, less time is left, so every help saves less. Waiting for all your helps first gets the most out of them.
 
 :::tip
 Help others too. Open the Alliance Help screen whenever you're online and tap **Help all**. It costs you nothing.

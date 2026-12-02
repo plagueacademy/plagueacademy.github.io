@@ -8,10 +8,10 @@ sidebar:
 Cada vez que empieces una construcción o una investigación:
 
 1. **Pulsa enseguida el botón de ayuda** (el icono del apretón de manos).
-2. **Espera** a que los miembros de la alianza te ayuden. Cada ayuda quita tiempo al temporizador, gratis.
+2. **Espera** hasta tener todas las ayudas que puedas recibir. Cada ayuda quita gratis un porcentaje del tiempo restante. Cuántas ayudas puedes recibir depende del nivel de tu Alliance Hall.
 3. **Solo entonces usa aceleradores** para el tiempo que quede.
 
-Si usas los aceleradores primero, el trabajo termina antes de que nadie pueda ayudar y las ayudas gratis se pierden.
+Las ayudas funcionan por porcentaje. Si usas aceleradores primero, queda menos tiempo y cada ayuda ahorra menos. Esperar primero a todas tus ayudas es lo que más tiempo ahorra.
 
 :::tip
 Ayuda tú también a los demás. Abre la pantalla de ayuda de la alianza cuando estés conectado y pulsa **Ayudar a todos**. No te cuesta nada.

@@ -8,7 +8,7 @@ hero:
 ---
 
 :::danger[302-es szerver]
-Soha ne fossz ki senkit a 302-es szerveren, és soha ne kémleld ki vagy támadd meg ott egy másik szövetség Sanctuaryjét. [Az összes szabály](/hu/alliance/rules/)
+Soha ne fossz ki karavánokat és Covert Operations küldetéseket a 302-es szerveren, és soha ne kémleld ki vagy támadd meg ott egy másik szövetség Sanctuaryjét. [Az összes szabály](/hu/alliance/rules/)
 :::
 
 ## Olvasd el először

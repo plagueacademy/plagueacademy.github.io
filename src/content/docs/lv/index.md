@@ -8,7 +8,7 @@ hero:
 ---
 
 :::danger[Serveris 302]
-Nekad neaplaupiet nevienu serverī 302 un nekad neizlūkojiet un neuzbrūciet tur citas alianses Sanctuary. [Visi noteikumi](/lv/alliance/rules/)
+Nekad neaplaupiet karavānas un Covert Operations serverī 302 un nekad neizlūkojiet un neuzbrūciet tur citas alianses Sanctuary. [Visi noteikumi](/lv/alliance/rules/)
 :::
 
 ## Izlasi vispirms

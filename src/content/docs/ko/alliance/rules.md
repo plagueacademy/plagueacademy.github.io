@@ -9,8 +9,10 @@ sidebar:
 
 ## 302 서버
 
+302 서버는 우리의 고향 왕국입니다. 이곳의 연맹들은 불가침 조약(NAP)을 맺었고, 이 규칙은 그 조약의 일부입니다.
+
 :::danger[절대 하지 마세요]
-- **302 서버에서는 누구도 약탈하지 마세요.**
+- **302 서버의 캐러밴과 Covert Operations를 약탈하지 마세요.**
 - **302 서버에서 다른 연맹의 Sanctuary를 정찰하거나 공격하지 마세요.**
 :::
 
@@ -18,7 +20,7 @@ sidebar:
 
 ### 지금 어느 왕국에 있는지 확인하세요
 
-302 서버는 우리의 고향 왕국입니다. 다른 왕국에 있을 때는 화면 위쪽의 노란 리본에 그 왕국의 번호가 표시됩니다. **리본이 없으면 302 서버에 있는 것이고**, 위의 규칙이 적용됩니다. 그곳에서는 누구도 약탈, 정찰, 공격하지 마세요.
+다른 왕국에 있을 때는 화면 위쪽의 노란 리본에 그 왕국의 번호가 표시됩니다. **리본이 없으면 302 서버에 있는 것이고**, 위의 규칙이 적용됩니다.
 
 ![지도 위쪽에 왕국 번호를 보여 주는 노란 리본](@images/alliance/kingdom-ribbon.jpg)
 
@@ -26,9 +28,16 @@ sidebar:
 
 ### 캐러밴: 우리 서버 제외하기
 
-**Caravan Trade** 화면에서 **Other's Caravan**을 열고 **Exclude caravans from this server**가 체크되어 있는지 확인하세요. 그러면 실수로 우리 서버의 캐러밴을 공격하지 않습니다.
+**Caravan Trade** 화면에서 **Other's Caravan**을 열고 **Exclude caravans from this server**가 체크되어 있는지 확인하세요. 그러면 실수로 우리 서버의 캐러밴을 약탈하지 않습니다.
 
 ![Exclude caravans from this server가 체크된 Caravan Trade 화면](@images/alliance/caravan-exclude-server.jpg)
+
+## 연맹이 없는 플레이어
+
+NAP는 연맹에만 적용됩니다. **연맹에 속하지 않은** 플레이어의 Sanctuary는 302 서버에서도 공격해도 됩니다.
+
+- 자원을 더 얻으려면 같은 Sanctuary를 계속 공격하지 마세요.
+- **plunder gains**가 나타나면 멈추세요. 그때부터는 그 Sanctuary에서 얻는 양이 줄어듭니다.
 
 ## 일반
 

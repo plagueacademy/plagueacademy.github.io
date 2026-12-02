@@ -8,7 +8,7 @@ hero:
 ---
 
 :::danger[Server 302]
-Never plunder anyone on server 302, and never scout or attack another alliance's Sanctuary there. [All rules](/alliance/rules/)
+Never plunder caravans or Covert Operations on server 302, and never scout or attack another alliance's Sanctuary there. [All rules](/alliance/rules/)
 :::
 
 ## Read first

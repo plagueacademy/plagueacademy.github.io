@@ -9,8 +9,10 @@ Ezek a szabályok óvják a kapcsolatunkat a szerverünk többi szövetségével
 
 ## 302-es szerver
 
+A 302-es szerver a saját királyságunk. Az itteni szövetségek megnemtámadási egyezményt (NAP) kötöttek, és ezek a szabályok annak részei.
+
 :::danger[Ezt soha ne csináld]
-- **Ne fossz ki senkit a 302-es szerveren.**
+- **Ne fossz ki karavánokat és Covert Operations küldetéseket a 302-es szerverről.**
 - **Ne kémleld ki és ne támadd meg más szövetség Sanctuaryjét a 302-es szerveren.**
 :::
 
@@ -18,7 +20,7 @@ Ezeknek a szabályoknak a megszegése olyan háborút indíthat, amit nem akarun
 
 ### Nézd meg, melyik királyságban vagy
 
-A 302-es szerver a saját királyságunk. Ha egy másik királyságban vagy, a képernyő tetején egy sárga szalag mutatja a számát. **Ha nincs szalag, akkor a 302-es szerveren vagy**, és a fenti szabályok érvényesek: ott senkit ne fossz ki, ne kémlelj ki és ne támadj meg.
+Ha egy másik királyságban vagy, a képernyő tetején egy sárga szalag mutatja a számát. **Ha nincs szalag, akkor a 302-es szerveren vagy**, és a fenti szabályok érvényesek.
 
 ![Sárga szalag a térkép tetején a királyság számával](@images/alliance/kingdom-ribbon.jpg)
 
@@ -26,9 +28,16 @@ A 302-es szerver a saját királyságunk. Ha egy másik királyságban vagy, a k
 
 ### Karavánok: zárd ki a saját szerveredet
 
-A **Caravan Trade** képernyőn nyisd meg az **Other's Caravan** fület, és ellenőrizd, hogy az **Exclude caravans from this server** be van pipálva. Így véletlenül sem támadsz meg egy karavánt a saját szerverünkről.
+A **Caravan Trade** képernyőn nyisd meg az **Other's Caravan** fület, és ellenőrizd, hogy az **Exclude caravans from this server** be van pipálva. Így véletlenül sem fosztasz ki egy karavánt a saját szerverünkről.
 
 ![Caravan Trade képernyő bepipált Exclude caravans from this server opcióval](@images/alliance/caravan-exclude-server.jpg)
+
+## Szövetség nélküli játékosok
+
+A NAP csak a szövetségekre vonatkozik. Azoknak a játékosoknak a Sanctuaryjét, akik **nincsenek szövetségben**, meg lehet támadni, a 302-es szerveren is.
+
+- Hogy több nyersanyagot szerezz, ne támadd újra és újra ugyanazt a Sanctuaryt.
+- Állj le, amikor megjelenik a **plunder gains**. Onnantól kevesebbet kapsz arról a Sanctuaryről.
 
 ## Általános
 

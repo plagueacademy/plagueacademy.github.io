@@ -8,7 +8,7 @@ hero:
 ---
 
 :::danger[302 서버]
-302 서버에서는 누구도 약탈하지 말고, 다른 연맹의 Sanctuary를 정찰하거나 공격하지 마세요. [전체 규칙](/ko/alliance/rules/)
+302 서버의 캐러밴과 Covert Operations는 절대 약탈하지 말고, 다른 연맹의 Sanctuary를 정찰하거나 공격하지 마세요. [전체 규칙](/ko/alliance/rules/)
 :::
 
 ## 먼저 읽어 주세요

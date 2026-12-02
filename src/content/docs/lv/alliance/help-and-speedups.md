@@ -8,10 +8,10 @@ sidebar:
 Katru reizi, kad sāc būvniecību vai pētījumu:
 
 1. **Uzreiz nospied palīdzības pogu** (rokasspiediena ikona).
-2. **Pagaidi**, kamēr alianses biedri palīdz. Katra palīdzība bez maksas samazina taimeri.
+2. **Pagaidi**, līdz esi saņēmis visu iespējamo palīdzību. Katra palīdzība bez maksas noņem daļu (procentus) no atlikušā laika. Cik palīdzību vari saņemt, atkarīgs no Alliance Hall līmeņa.
 3. **Tikai tad izmanto paātrinājumus** atlikušajam laikam.
 
-Ja vispirms izmanto paātrinājumus, darbs beidzas, pirms kāds paspēj palīdzēt, un bezmaksas palīdzība aiziet zudumā.
+Palīdzība darbojas procentos. Ja vispirms izmanto paātrinājumus, atlikušā laika ir mazāk, un katra palīdzība ietaupa mazāk. Ja vispirms sagaidi visu palīdzību, tā dod visvairāk.
 
 :::tip
 Palīdzi arī citiem. Kad esi spēlē, atver alianses palīdzības ekrānu un nospied **Palīdzēt visiem**. Tev tas neko nemaksā.
