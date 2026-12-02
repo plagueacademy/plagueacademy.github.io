@@ -1,8 +1,26 @@
 ---
-title: Last Asylum Plague Guide
-description: Tips and tricks for our alliance, in English, Russian, Latvian, Hungarian, Spanish and Korean.
+title: "Welcome"
+description: "Rules, event guides and tips for our alliance in Last Asylum Plague."
+template: splash
+hero:
+  title: "Alliance handbook"
+  tagline: "Our rules, what to do in each event, and what to build and research next. Switch language at the top of the page."
 ---
 
-Welcome! This site collects the most important tips for **Last Asylum: Plague**.
+:::danger[Server 302]
+Never plunder anyone on server 302, and never scout or attack another alliance's Sanctuary there. [All rules](/alliance/rules/)
+:::
 
-Use the language menu at the top to switch language. Pick a guide from the sidebar to get started.
+## Read first
+
+- [Alliance rules](/alliance/rules/) Read these first. Breaking them can get you removed.
+- [Help first, then speed up](/alliance/help-and-speedups/) The one habit that saves everyone time.
+- [Alliance tips](/alliance/tips/) Treasures, alliance research, and where to put your city.
+- [Alliance Duel](/events/alliance-duel/) What to spend and what to save, day by day.
+
+## Heroes, buildings and research
+
+- [Heroes and gear](/heroes/gear/) Hero line-up and the order to upgrade gear.
+- [Sanctuary](/buildings/sanctuary/) Buildings you need for every Sanctuary level.
+- [Research priority](/research/priority/) Which research to do first.
+- [Ministry titles](/kingdom/ministry-titles/) What each title gives and how to get one.

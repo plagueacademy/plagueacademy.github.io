@@ -1,0 +1,26 @@
+---
+title: "Üdvözlünk"
+description: "Szövetségünk szabályai, eseményútmutatók és tippek a Last Asylum: Plague játékhoz."
+template: splash
+hero:
+  title: "Szövetségi kézikönyv"
+  tagline: "A szabályaink, mit kell csinálni az egyes eseményeken, és mit érdemes legközelebb építeni és kutatni. A nyelvet az oldal tetején válthatod."
+---
+
+:::danger[302-es szerver]
+Soha ne fossz ki senkit a 302-es szerveren, és soha ne kémleld ki vagy támadd meg ott egy másik szövetség Sanctuaryjét. [Az összes szabály](/hu/alliance/rules/)
+:::
+
+## Olvasd el először
+
+- [Szövetségi szabályok](/hu/alliance/rules/) Ezeket olvasd el először. Megszegésükért kizárás jár.
+- [Előbb segítség, aztán gyorsítás](/hu/alliance/help-and-speedups/) Egy szokás, ami mindenkinek időt spórol.
+- [Szövetségi tippek](/hu/alliance/tips/) Kincsek, szövetségi kutatás, és hová tedd a városodat.
+- [Alliance Duel](/hu/events/alliance-duel/) Mit költs el és mit spórolj, napról napra.
+
+## Hősök, épületek és kutatás
+
+- [Hősök és felszerelés](/hu/heroes/gear/) A hősök felállása és a felszerelés fejlesztési sorrendje.
+- [Sanctuary](/hu/buildings/sanctuary/) Milyen épületek kellenek az egyes Sanctuary szintekhez.
+- [Kutatási sorrend](/hu/research/priority/) Mit kutass először.
+- [Miniszteri címek](/hu/kingdom/ministry-titles/) Mit ad az egyes cím, és hogyan kaphatod meg.

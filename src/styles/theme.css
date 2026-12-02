@@ -1,0 +1,398 @@
+/*
+ * Last Asylum: Plague — alliance handbook.
+ * Layout concept: a quarantine ward's case file. Slate walls, paper-white text,
+ * typewritten labels, notices pinned with a label set into their border.
+ * Dark only. Phones first.
+ */
+@import '@fontsource/ibm-plex-sans/400.css';
+@import '@fontsource/ibm-plex-sans/500.css';
+@import '@fontsource/ibm-plex-sans/600.css';
+@import '@fontsource/ibm-plex-sans/400-italic.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+@import '@fontsource/big-shoulders-stencil/700.css';
+
+:root,
+:root[data-theme='light'],
+::backdrop {
+	/* Palette */
+	--ward: #171b1d; /* slate wall */
+	--ward-raised: #1f2528;
+	--rule: #31393d;
+	--chalk: #e6e2d8; /* paper under fluorescent light */
+	--chalk-dim: #a4a69f;
+	--chalk-faint: #6f7470;
+	--iodine: #d6a04a; /* antiseptic stain, the one accent */
+	--alarm: #e2654f;
+
+	/* Type */
+	--font-body: 'IBM Plex Sans', system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+	--font-label: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, 'Apple SD Gothic Neo', monospace;
+	--font-stencil: 'Big Shoulders Stencil', 'Arial Narrow', sans-serif;
+
+	/* Starlight mapping */
+	--sl-font: var(--font-body);
+	--sl-font-mono: var(--font-label);
+	--sl-color-white: #f3f0e8;
+	--sl-color-gray-1: var(--chalk);
+	--sl-color-gray-2: #c9c7bf;
+	--sl-color-gray-3: var(--chalk-dim);
+	--sl-color-gray-4: var(--chalk-faint);
+	--sl-color-gray-5: var(--rule);
+	--sl-color-gray-6: var(--ward-raised);
+	--sl-color-gray-7: #1b2023;
+	--sl-color-black: var(--ward);
+	--sl-color-accent-low: #3a2f1c;
+	--sl-color-accent: #b88638;
+	--sl-color-accent-high: #ecc98a;
+	--sl-color-text: var(--chalk);
+	--sl-color-text-accent: var(--iodine);
+	--sl-color-text-invert: var(--ward);
+	--sl-color-bg: var(--ward);
+	--sl-color-bg-nav: var(--ward);
+	--sl-color-bg-sidebar: var(--ward);
+	--sl-color-bg-inline-code: var(--ward-raised);
+	--sl-color-bg-accent: var(--iodine);
+	--sl-color-hairline-light: var(--rule);
+	--sl-color-hairline: var(--rule);
+	--sl-color-hairline-shade: #0e1112;
+	--sl-color-backdrop-overlay: rgba(10, 12, 13, 0.75);
+
+	--sl-text-h1: 2rem;
+	--sl-text-h2: 1.375rem;
+	--sl-text-h3: 1.0625rem;
+	--sl-line-height: 1.6;
+	--sl-content-width: 44rem;
+
+	color-scheme: dark;
+}
+
+body {
+	background: var(--ward);
+	color: var(--chalk);
+	-webkit-tap-highlight-color: transparent;
+}
+::selection {
+	background: var(--sl-color-accent-low);
+	color: var(--sl-color-white);
+}
+
+/* ---------- Header ---------- */
+.page > header {
+	border-bottom: 1px solid var(--rule);
+}
+starlight-lang-select label {
+	border: 1px solid var(--rule);
+	border-radius: 4px;
+	height: 2.25rem;
+	color: var(--chalk);
+}
+starlight-lang-select select {
+	height: 100%;
+	padding-block: 0;
+	font-size: 0.875rem;
+}
+@media (max-width: 50rem) {
+	starlight-lang-select label {
+		--sl-select-width: 6.4em !important;
+	}
+	starlight-lang-select .label-icon {
+		display: none;
+	}
+	starlight-lang-select select {
+		padding-inline-start: 0.7rem !important;
+		text-overflow: clip;
+	}
+}
+
+/* ---------- Type ---------- */
+h1#_top,
+.sl-markdown-content :is(h1, h2, h3, h4) {
+	font-family: var(--font-body);
+	color: var(--sl-color-white);
+	text-wrap: balance;
+}
+h1#_top {
+	font-weight: 600;
+	letter-spacing: -0.015em;
+	line-height: 1.15;
+}
+.sl-markdown-content h2 {
+	font-weight: 600;
+	letter-spacing: -0.005em;
+}
+.sl-markdown-content .sl-heading-wrapper.level-h2 {
+	margin-top: 2.75rem;
+}
+.sl-markdown-content h3 {
+	font-weight: 600;
+	color: var(--chalk);
+}
+.sl-markdown-content p,
+.sl-markdown-content li {
+	color: var(--chalk);
+}
+.sl-markdown-content strong {
+	color: var(--sl-color-white);
+	font-weight: 600;
+}
+.sl-markdown-content a {
+	color: var(--iodine);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.2em;
+}
+.sl-markdown-content a:hover {
+	color: var(--sl-color-accent-high);
+}
+.sl-markdown-content li::marker {
+	color: var(--chalk-faint);
+}
+.sl-markdown-content ol > li::marker {
+	font-family: var(--font-label);
+	font-size: 0.9em;
+}
+/* The first paragraph is the page's lead */
+.sl-markdown-content > p:first-child {
+	font-size: 1.0625rem;
+	color: var(--sl-color-gray-2);
+}
+
+/* ---------- Images & screenshots ---------- */
+.sl-markdown-content img {
+	display: block;
+	max-width: 100%;
+	/* Tall phone screenshots stay within one screen */
+	max-height: 75vh;
+	width: auto;
+	height: auto;
+	border: 1px solid var(--rule);
+	border-radius: 4px;
+	margin-block: 1.25rem;
+}
+/* An image directly followed by an italic line: that line is the caption */
+.sl-markdown-content p:has(> img) + p > em:only-child {
+	display: block;
+	margin-top: -0.75rem;
+	font-size: 0.875rem;
+	font-style: normal;
+	color: var(--chalk-dim);
+}
+
+/* ---------- Tables: a ward ledger ---------- */
+.sl-markdown-content table {
+	display: block;
+	overflow-x: auto;
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 0.9375rem;
+	font-variant-numeric: tabular-nums;
+}
+.sl-markdown-content :is(th, td) {
+	padding: 0.6rem 0.75rem 0.6rem 0;
+	border: none;
+	border-bottom: 1px solid var(--rule);
+	vertical-align: top;
+	background: none;
+}
+.sl-markdown-content th {
+	font-family: var(--font-label);
+	font-size: 0.75rem;
+	font-weight: 500;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--chalk-faint);
+	text-align: start;
+	border-bottom-color: var(--chalk-faint);
+}
+.sl-markdown-content td:first-child {
+	font-family: var(--font-label);
+	font-size: 0.875rem;
+	color: var(--sl-color-white);
+	white-space: nowrap;
+	padding-inline-end: 1rem;
+}
+@media (max-width: 30rem) {
+	.sl-markdown-content table {
+		font-size: 0.875rem;
+	}
+}
+
+/* ---------- Notices: label set into the top border ---------- */
+.starlight-aside {
+	--notice: var(--chalk-faint);
+	position: relative;
+	background: none;
+	border: 1px solid var(--notice);
+	border-radius: 4px;
+	padding: 1.1rem 1rem 0.9rem;
+	margin-top: 2rem;
+}
+.starlight-aside__title {
+	position: absolute;
+	top: 0;
+	left: 0.75rem;
+	translate: 0 -50%;
+	margin: 0;
+	padding: 0 0.4rem;
+	background: var(--ward);
+	color: var(--notice);
+	font-family: var(--font-label);
+	font-size: 0.75rem;
+	font-weight: 500;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	line-height: 1;
+	gap: 0.35rem;
+}
+.starlight-aside__title svg {
+	width: 0.9rem;
+	height: 0.9rem;
+}
+.starlight-aside__content {
+	color: var(--chalk);
+}
+.starlight-aside--tip,
+.starlight-aside--caution {
+	--notice: var(--iodine);
+}
+.starlight-aside--note {
+	--notice: var(--chalk-dim);
+}
+.starlight-aside--danger {
+	--notice: var(--alarm);
+	border-width: 2px;
+}
+
+/* ---------- Sidebar & phone menu ---------- */
+.sidebar-content .group-label .large {
+	font-family: var(--font-label);
+	font-size: 0.75rem;
+	font-weight: 500;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--chalk-faint);
+}
+.sidebar-content a {
+	border-radius: 4px;
+	color: var(--chalk);
+}
+.sidebar-content a:hover {
+	color: var(--sl-color-white);
+}
+.sidebar-content a[aria-current='page'] {
+	background: var(--ward-raised);
+	color: var(--iodine);
+	font-weight: 600;
+}
+@media (max-width: 50rem) {
+	.sidebar-content a {
+		min-height: 2.75rem;
+		display: flex;
+		align-items: center;
+		font-size: 1rem;
+	}
+}
+mobile-starlight-toc nav {
+	background: var(--ward);
+	border-bottom: 1px solid var(--rule);
+}
+
+/* Prev / next */
+.pagination-links a {
+	background: none;
+	border: 1px solid var(--rule);
+	border-radius: 4px;
+	box-shadow: none;
+}
+.pagination-links a:hover {
+	border-color: var(--chalk-faint);
+}
+
+/* ---------- Homepage ---------- */
+.hero {
+	padding-block: 1.5rem 0.5rem;
+	text-align: start;
+	justify-items: start;
+}
+.hero > .stack,
+.hero .copy {
+	align-items: flex-start;
+	text-align: start;
+}
+.hero h1 {
+	font-family: var(--font-body);
+	font-weight: 600;
+	letter-spacing: -0.02em;
+	font-size: clamp(2rem, 8vw, 2.75rem);
+	color: var(--sl-color-white);
+}
+.hero .tagline {
+	font-size: 1.0625rem;
+	color: var(--chalk-dim);
+	max-width: 34rem;
+}
+/* Homepage section headings read as file-tab labels */
+[data-has-hero] .sl-markdown-content h2 {
+	font-family: var(--font-label);
+	font-size: 0.75rem;
+	font-weight: 500;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--chalk-faint);
+}
+[data-has-hero] .sl-markdown-content .sl-heading-wrapper.level-h2 {
+	margin-top: 2.25rem;
+}
+/* Top-level lists on the homepage: the handbook's index, one tappable row per entry */
+[data-has-hero] .sl-markdown-content > ul {
+	list-style: none;
+	padding: 0;
+	margin-top: 0.5rem;
+	border-top: 1px solid var(--rule);
+	display: grid;
+	grid-template-columns: 1fr;
+	column-gap: 2rem;
+}
+@media (min-width: 45rem) {
+	[data-has-hero] .sl-markdown-content > ul {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+[data-has-hero] .sl-markdown-content > ul > li {
+	position: relative;
+	margin: 0;
+	padding: 0.85rem 0;
+	border-bottom: 1px solid var(--rule);
+	color: var(--chalk-dim);
+	font-size: 0.9375rem;
+	line-height: 1.45;
+}
+[data-has-hero] .sl-markdown-content > ul > li a {
+	display: block;
+	font-size: 1.0625rem;
+	font-weight: 600;
+	color: var(--sl-color-white);
+	text-decoration: none;
+	margin-bottom: 0.15rem;
+}
+[data-has-hero] .sl-markdown-content > ul > li a::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+}
+[data-has-hero] .sl-markdown-content > ul > li:hover a,
+[data-has-hero] .sl-markdown-content > ul > li a:focus-visible {
+	color: var(--iodine);
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 50rem) {
+	:root {
+		--sl-content-pad-x: 1rem;
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	* {
+		transition: none !important;
+	}
+}

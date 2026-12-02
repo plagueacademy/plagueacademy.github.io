@@ -21,10 +21,32 @@ Built with [Astro Starlight](https://starlight.astro.build), hosted on GitHub Pa
 
 Pages that aren't translated yet show the English version with a notice.
 
+## Images and screenshots
+
+1. Put the file in `src/images/` (subfolders are fine), e.g. `src/images/events/duel-day-2.png`.
+2. Use it in a page with the `@images/` path:
+
+   ```md
+   ![Alliance Duel Day 2 points screen](@images/events/duel-day-2.png)
+
+   *Caption text goes here (optional).*
+   ```
+
+Always use `@images/…`, never `./`. The same line then works in every language after translation.
+PNG, JPG and WebP work. Big phone screenshots are shrunk to WebP automatically.
+The text in `[ ]` is translated; describe what the picture shows.
+
+**The site is public:** crop or blur player names, chat and anything private before adding a screenshot.
+
 ## Translating
 
+Put your key in a `.env` file in the project folder (it's never committed):
+
+```
+ANTHROPIC_API_KEY=sk-ant-...
+```
+
 ```sh
-export ANTHROPIC_API_KEY=sk-ant-...   # once per terminal
 npm run translate                     # only new/changed pages
 npm run translate -- --dry-run        # see what would be translated
 npm run translate -- --lang ko        # just one language

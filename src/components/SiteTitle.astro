@@ -1,0 +1,38 @@
+---
+const { siteTitleHref } = Astro.locals.starlightRoute;
+---
+
+<a href={siteTitleHref} class="site-title" translate="no">
+	<span class="mark">Last Asylum</span>
+	<span class="sub">alliance handbook</span>
+</a>
+
+<style>
+	.site-title {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		text-decoration: none;
+		min-width: 0;
+		line-height: 1;
+		white-space: nowrap;
+	}
+	.mark {
+		font-family: var(--font-stencil);
+		font-weight: 700;
+		font-size: 1.45rem;
+		letter-spacing: 0.04em;
+		text-transform: uppercase;
+		color: var(--chalk);
+	}
+	.sub {
+		font-family: var(--font-label);
+		font-size: 0.6875rem;
+		letter-spacing: 0.04em;
+		color: var(--chalk-faint);
+		margin-top: 0.2rem;
+	}
+	.site-title:hover .mark {
+		color: var(--sl-color-white);
+	}
+</style>

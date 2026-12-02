@@ -1,0 +1,26 @@
+---
+title: "Alliance Caravan"
+description: "Which caravans to plunder for Kingdom War points."
+sidebar:
+  order: 3
+---
+
+Every day a caravan sets off at 00:00 server time. Other players can plunder it on the way, and you can plunder theirs. You have **4 plunder attempts** per day.
+
+## What to plunder
+
+- **Target the kingdom we're fighting in [Kingdom War](/events/kingdom-war/) (KvK).** Plundering their caravans scores points for our kingdom.
+- **Always pick caravans that haven't been plundered yet**, so your attempt scores KvK points.
+- Use all 4 attempts every day.
+
+## Sending your own caravan
+
+The [Alliance Duel](/events/alliance-duel/) gives big points for **UR** caravans and **UR Covert Operations**, but only on **Tuesday and Saturday**.
+
+- **Free-to-play players:** on the other days, send out whatever caravan you get. Don't spend anything trying to get a UR.
+- Then you have enough chances left to send out UR caravans on Tuesday and Saturday.
+- Do the same with **Covert Operations**.
+
+## Never
+
+- **Never plunder caravans from server 302.** Keep **Exclude caravans from this server** ticked on the Caravan Trade screen. See the [alliance rules](/alliance/rules/).

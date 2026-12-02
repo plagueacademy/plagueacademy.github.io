@@ -1,0 +1,48 @@
+---
+// Like Starlight's header, but the language picker stays visible on phones
+// (it's the main reason people come here) and there is no theme or social clutter.
+import config from 'virtual:starlight/user-config';
+import LanguageSelect from 'virtual:starlight/components/LanguageSelect';
+import Search from 'virtual:starlight/components/Search';
+import SiteTitle from 'virtual:starlight/components/SiteTitle';
+const shouldRenderSearch =
+	config.pagefind || config.components.Search !== '@astrojs/starlight/components/Search.astro';
+---
+
+<div class="header">
+	<div class="title-wrapper sl-flex"><SiteTitle /></div>
+	<div class="right sl-flex print:hidden">
+		{shouldRenderSearch && <Search />}
+		<div class="lang"><LanguageSelect /></div>
+	</div>
+</div>
+
+<style>
+	.header {
+		display: flex;
+		gap: 0.75rem;
+		justify-content: space-between;
+		align-items: center;
+		height: 100%;
+	}
+	.title-wrapper {
+		overflow: clip;
+		min-width: 0;
+		padding: 0.25rem;
+		margin: -0.25rem;
+	}
+	.right {
+		align-items: center;
+		gap: 0.5rem;
+	}
+	@media (min-width: 50rem) {
+		.header {
+			display: grid;
+			grid-template-columns: auto 1fr;
+		}
+		.right {
+			justify-content: flex-end;
+			gap: 1rem;
+		}
+	}
+</style>

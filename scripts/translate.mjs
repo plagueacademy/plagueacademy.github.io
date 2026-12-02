@@ -74,12 +74,14 @@ const OUTPUT_SCHEMA = {
 		title: { type: 'string' },
 		description: { type: 'string' },
 		body: { type: 'string' },
+		hero_title: { type: 'string' },
+		hero_tagline: { type: 'string' },
 	},
-	required: ['title', 'description', 'body'],
+	required: ['title', 'description', 'body', 'hero_title', 'hero_tagline'],
 	additionalProperties: false,
 };
 
-const client = dryRun ? null : new Anthropic();
+let client = null;
 
 async function translate(lang, page) {
 	const system = `You translate pages of a fan-made tips guide for the mobile game "Last Asylum: Plague" from English into ${LANGS[lang]}.
@@ -90,11 +92,14 @@ ${glossaryFor(lang)}
 
 Game terms that are not in the glossary (hero, building, event and item names) stay in English.
 Keep the Markdown structure exactly: headings, lists, tables, bold/italics, links (translate link text, never URLs), images, code, and any HTML or MDX components and their props.
+Keep Starlight asides (:::tip, :::note, :::danger[Title], closing :::) on their own lines; translate only the title inside the brackets. Drop HTML comments (<!-- ... -->); they are notes for editors.
 Write naturally, the way a fluent player would explain it. Do not add or drop content.
-Return the translated title, description and body. If the description is empty, return an empty string.`;
+Return the translated title, description, body, hero title and hero tagline. Return an empty string for any of them that is empty.`;
 
 	const user = `Title: ${page.data.title ?? ''}
 Description: ${page.data.description ?? ''}
+Hero title: ${page.data.hero?.title ?? ''}
+Hero tagline: ${page.data.hero?.tagline ?? ''}
 
 Body:
 ${page.content}`;
@@ -124,16 +129,22 @@ ${page.content}`;
 	return JSON.parse(text);
 }
 
-function render(page, result) {
+function render(lang, page, result) {
 	// Keep the English frontmatter (sidebar order, template, ...) and swap in the translations.
 	// Title and description are always written as quoted strings so a ":" can't break the YAML.
-	const { title, description, ...rest } = page.data;
+	const { title, description, ...rest } = structuredClone(page.data);
+	if (rest.hero) {
+		if (result.hero_title) rest.hero.title = result.hero_title;
+		if (result.hero_tagline) rest.hero.tagline = result.hero_tagline;
+	}
 	let fm = `title: ${JSON.stringify(result.title)}\n`;
 	if (description !== undefined || result.description) {
 		fm += `description: ${JSON.stringify(result.description)}\n`;
 	}
 	if (Object.keys(rest).length) fm += yaml.dump(rest);
-	return `---\n${fm}---\n\n${result.body.trim()}\n`;
+	// Internal links like (/events/) must point at the same language: (/ru/events/).
+	const body = result.body.trim().replace(/\]\(\/(?!\/)/g, `](/${lang}/`);
+	return `---\n${fm}---\n\n${body}\n`;
 }
 
 // Build the job list.
@@ -162,6 +173,7 @@ if (!jobs.length) {
 } else if (dryRun) {
 	for (const j of jobs) console.log(`would translate ${j.rel} → ${j.lang}`);
 } else {
+	client = new Anthropic();
 	let failed = 0;
 	const queue = [...jobs];
 	const worker = async () => {
@@ -169,7 +181,7 @@ if (!jobs.length) {
 			try {
 				const result = await translate(job.lang, job.page);
 				fs.mkdirSync(path.dirname(job.target), { recursive: true });
-				fs.writeFileSync(job.target, render(job.page, result));
+				fs.writeFileSync(job.target, render(job.lang, job.page, result));
 				(lock[job.rel] ??= {})[job.lang] = job.hash;
 				console.log(`✓ ${job.rel} → ${job.lang}`);
 			} catch (err) {

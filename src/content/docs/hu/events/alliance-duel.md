@@ -1,0 +1,72 @@
+---
+title: "Alliance Duel"
+description: "Mit költs el és mit spórolj az Alliance Duel egyes napjain."
+sidebar:
+  order: 1
+---
+
+A szövetségünk minden héten kap egy ellenfelet. **Hétfőtől szombatig** minden napnak saját témája van, és az adott nap tevékenységéért kapsz pontot. Minden nap **00:00 UTC**-kor kezdődik.
+
+:::tip[Az aranyszabály]
+**Minden tárgyat a saját napjára tartogass.** A hétfőn elhasznált hősszilánkok vagy a rossz napon használt gyorsítók nem adnak Duel pontot.
+:::
+
+## Vasárnap: felkészülés
+
+- A nap második ingyenes állóképességét csak közvetlenül a reset előtt vedd fel. Így hétfőn több állóképességgel kezdesz.
+- Teljesítsd a **Falcon Quests** feladatokat, de még ne vedd át őket. Hétfőn vedd át.
+- Küldd ki az osztagaidat gyűjteni, hogy a reset után érjenek vissza.
+
+## 1. nap (hétfő): Raven
+
+**Ma használd:** Raven Essence, Raven Fruit, állóképesség, Raven Epigraph Chests.
+
+- Vedd át a vasárnap teljesített Falcon Quests feladatokat.
+- A gyűjtés is pontot ad, ezért az osztagaid egész nap gyűjtsenek.
+
+## 2. nap (kedd): építés
+
+**Ma használd:** építési gyorsítók, túlélők toborzása, UR Caravans, UR Covert Operations.
+
+- A kész fejlesztések azon a napon számítanak, amikor átveszed őket. Ha egy fejlesztés kedd előtt elkészül, hagyd ott, és ma vedd át.
+- Ma ne használd a Falcon Quests feladatokat. Tartogasd őket szerdára.
+
+## 3. nap (szerda): technológia
+
+**Ma használd:** kutatási gyorsítók, Study Scrolls, Raven Gear Chests.
+
+- Időzítsd a hosszú kutatásodat úgy, hogy ma érjen véget, akármilyen korán is indítod.
+- Olyan kutatást válassz, ami Study Scrolls tekercseket használ. A tekercsek a kutatáson felül is pontot adnak.
+- Vedd át a kedden félretett Falcon Quests feladatokat.
+
+## 4. nap (csütörtök): hősök
+
+**Ma használd:** hősszilánkok, hőstoborzó jegyek, képességtárgyak, Antitoxin.
+
+- Küldd a fejlesztett hőseidet a [Watchtower](/hu/events/other-events/#watchtower)-be, hogy még több Antitoxint szerezz.
+- Ma ne használd a Falcon Quests feladatokat. Tartogasd őket péntekre.
+
+## 5. nap (péntek): felkészülés
+
+**Ma használd:** kiképzési gyorsítók.
+
+- Koncentrálj a **csapatok előléptetésére**. Ma ez adja a legtöbb pontot. Új csapatot csak akkor képezz, ha már nincs mit előléptetni.
+- Vedd át a csütörtökön félretett Falcon Quests feladatokat.
+
+## 6. nap (szombat): portyázás
+
+**Ma használd:** UR Caravans, UR Covert Operations.
+
+- Támadd az **ellenfél szövetség** játékosait. Sokkal több pontot adnak, mint bárki más.
+- **Üss mezőket.** A térképmezőkön lévő csapatok megtámadása nem kerül állóképességbe, és mindig öl csapatot.
+- A reset után fejleszd a felszerelésedet, hogy a felszerelés-eseményben is pontot szerezz. Lásd: [Hősök és felszerelés](/hu/heroes/gear/).
+- **Vedd le a hősöket a falakról, és kapcsolj pajzsot.** Ma az ellenfél szövetség is támad minket.
+- Tartsd be a [302-es szerverre vonatkozó szabályainkat](/hu/alliance/rules/).
+
+## Több pont: igazodj a Survival Battle körhöz
+
+A [Survival Battle](/hu/events/survival-battle/) minden nap 4 órás körökben fut, és minden körnek saját témája van. Mielőtt elköltöd a tárgyaidat, nézd meg, melyik kör illik a mai Duel témához (például kutatás szerdán, kiképzés pénteken), és abban a körben költsd el őket. Így ugyanazok a tárgyak mindkét eseményben pontot adnak.
+
+:::note
+A pontértékek változnak a játékfrissítésekkel és a Duel kutatásokkal. Nézd meg a játékban az esemény képernyőjét.
+:::

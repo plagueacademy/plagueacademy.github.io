@@ -1,0 +1,13 @@
+---
+title: "Szövetségi tippek"
+description: "Apró szokások, amelyek az egész szövetséget erősebbé teszik."
+sidebar:
+  order: 3
+---
+
+Apróságok, amiket minden tag megtehet. Mindegyik az egész szövetségnek segít.
+
+- **Oszd meg a kincseidet.** Ha kincset találsz, oszd meg a szövetségben, hogy mások is segíthessenek kiásni.
+- **Használd a szövetségi segítséget.** Nyomd meg a segítséget minden építésnél és kutatásnál, és segíts te is másoknak. Lásd: [előbb segítség, aztán gyorsítás](/hu/alliance/help-and-speedups/).
+- **Vegyél részt a szövetségi kutatásban.** Mindenkit erősebbé tesz.
+- **Költöztesd a városodat a gyülekezési pont közelébe.** Így gyorsan be tudsz szállni a csapattámadásokba, és meg tudjuk védeni egymást.

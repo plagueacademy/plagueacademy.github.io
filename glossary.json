@@ -1,8 +1,586 @@
 {
   "_help": "Map each game term to the exact name the game shows in each language (switch the game language to look them up). Leave a language empty to keep the English term.",
   "terms": {
-    "Headquarters": { "ru": "", "lv": "", "hu": "", "es": "", "ko": "" },
-    "Alliance": { "ru": "", "lv": "", "hu": "", "es": "", "ko": "" },
-    "Speed-up": { "ru": "", "lv": "", "hu": "", "es": "", "ko": "" }
+    "Sanctuary": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Alliance Hall": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Alliance Duel": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Survival Battle": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Alliance Caravan": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Kingdom War": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Royal City Scramble": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Royal City": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Demon King": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Elixir Scramble": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Alliance Expedition": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Blight Camp": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Apex Arena": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Raven": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Raven Essence": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Raven Fruit": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Raven Gear Chest": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Falcon Quest": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Study Scroll": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Covert Operation": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Caravan": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Antitoxin": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Antitoxin Workshop": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Hero Shard": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Speedup": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Help": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Shield": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Plunder": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Scout": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Walls": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Training Grounds": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Infirmary": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "1st Lab": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Warrior Statue": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Barracks": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Farm": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Lumberyard": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Herb Garden": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Granary": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Lumber Depot": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Herb Storage": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Warrior": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Ranger": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Warlock": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "King": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Queen": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Minister of Construction": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Minister of Development": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Minister of War": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Minister of Strategy": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Minister of the Inner Court": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "King of Battle": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Chief of War": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Chief of Affairs": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "R4": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "R5": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Raven Epigraph Chest": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Watchtower": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Stamina": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Promote": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "War Frenzy": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Demon King blight": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Treasure": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Assembly Point": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Alliance Research": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Cheese Trap": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Undead Siege": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Thief Hunt": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Pandemic Experience": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Crystal Cluster Valley": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Canyon Conquest": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Rally": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Gear": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Sword": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Boots": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Gloves": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Armor": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Tank": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "DPS": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Support": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Star materials": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Gear event": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    },
+    "Faction": {
+      "ru": "",
+      "lv": "",
+      "hu": "",
+      "es": "",
+      "ko": ""
+    }
   }
 }

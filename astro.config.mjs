@@ -8,6 +8,12 @@ import starlight from '@astrojs/starlight';
 const GITHUB_USER = 'plagueacademy';
 const BASE = '/';
 
+const group = (directory, label, translations) => ({
+	label,
+	translations,
+	items: [{ autogenerate: { directory } }],
+});
+
 export default defineConfig({
 	site: `https://${GITHUB_USER}.github.io`,
 	base: BASE,
@@ -24,21 +30,23 @@ export default defineConfig({
 				es: { label: 'Español', lang: 'es' },
 				ko: { label: '한국어', lang: 'ko' },
 			},
-			social: [
-				{ icon: 'github', label: 'GitHub', href: `https://github.com/${GITHUB_USER}` },
-			],
+			customCss: ['./src/styles/theme.css'],
+			components: {
+				Header: './src/components/Header.astro',
+				SiteTitle: './src/components/SiteTitle.astro',
+				ThemeProvider: './src/components/ThemeProvider.astro',
+				ThemeSelect: './src/components/ThemeSelect.astro',
+				MobileMenuFooter: './src/components/MobileMenuFooter.astro',
+			},
+			head: [{ tag: 'meta', attrs: { name: 'theme-color', content: '#171b1d' } }],
+			// One sidebar group per folder in src/content/docs. Page order: `sidebar.order` in each page.
 			sidebar: [
-				{
-					label: 'Guides',
-					translations: {
-						ru: 'Гайды',
-						lv: 'Ceļveži',
-						hu: 'Útmutatók',
-						es: 'Guías',
-						ko: '가이드',
-					},
-					items: [{ autogenerate: { directory: 'guides' } }],
-				},
+				group('alliance', 'Alliance', { ru: 'Альянс', lv: 'Alianse', hu: 'Szövetség', es: 'Alianza', ko: '연맹' }),
+				group('events', 'Events', { ru: 'События', lv: 'Notikumi', hu: 'Események', es: 'Eventos', ko: '이벤트' }),
+				group('heroes', 'Heroes', { ru: 'Герои', lv: 'Varoņi', hu: 'Hősök', es: 'Héroes', ko: '영웅' }),
+				group('buildings', 'Buildings', { ru: 'Здания', lv: 'Ēkas', hu: 'Épületek', es: 'Edificios', ko: '건물' }),
+				group('research', 'Research', { ru: 'Исследования', lv: 'Pētniecība', hu: 'Kutatás', es: 'Investigación', ko: '연구' }),
+				group('kingdom', 'Kingdom', { ru: 'Королевство', lv: 'Karaliste', hu: 'Királyság', es: 'Reino', ko: '왕국' }),
 			],
 		}),
 	],
