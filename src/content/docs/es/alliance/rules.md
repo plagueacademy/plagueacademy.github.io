@@ -18,11 +18,11 @@ Romper estas reglas puede empezar una guerra que no queremos. Quien las rompa va
 
 ### Comprueba en qué reino estás
 
-Cuando miras el mapa de otro reino, una cinta amarilla arriba de la pantalla muestra su número. Si dice **Kingdom#302**, se aplican las reglas de arriba: no saquees, no espíes ni ataques a nadie allí.
+El servidor 302 es nuestro reino de origen. Cuando estás en otro reino, una cinta amarilla arriba de la pantalla muestra su número. **Si no hay cinta, estás en el servidor 302**, y se aplican las reglas de arriba: no saquees, no espíes ni ataques a nadie allí.
 
 ![Cinta amarilla arriba del mapa con el número del reino](@images/alliance/kingdom-ribbon.jpg)
 
-*Ejemplo de Kingdom#295. En el servidor 302 aparece Kingdom#302.*
+*La cinta solo aparece en otros reinos. Este ejemplo es de Kingdom#295.*
 
 ### Caravanas: excluye tu propio servidor
 

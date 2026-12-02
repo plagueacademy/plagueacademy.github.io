@@ -18,11 +18,11 @@ Breaking these rules can start a war we don't want. Repeat offenders will be rem
 
 ### Check which kingdom you are in
 
-When you look at another kingdom's map, a yellow ribbon at the top of the screen shows its number. If it says **Kingdom#302**, the rules above apply: don't plunder, scout or attack anyone there.
+Server 302 is our home kingdom. When you are in another kingdom, a yellow ribbon at the top of the screen shows its number. **No ribbon means you are on server 302**, and the rules above apply: don't plunder, scout or attack anyone there.
 
 ![Yellow ribbon at the top of the map showing the kingdom number](@images/alliance/kingdom-ribbon.jpg)
 
-*Example from Kingdom#295. On server 302 it shows Kingdom#302.*
+*The ribbon only appears in other kingdoms. This example is from Kingdom#295.*
 
 ### Caravans: exclude your own server
 

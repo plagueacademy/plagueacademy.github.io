@@ -18,11 +18,11 @@ Ezeknek a szabályoknak a megszegése olyan háborút indíthat, amit nem akarun
 
 ### Nézd meg, melyik királyságban vagy
 
-Amikor egy másik királyság térképét nézed, a képernyő tetején egy sárga szalag mutatja a számát. Ha az áll rajta, hogy **Kingdom#302**, akkor a fenti szabályok érvényesek: ott senkit ne fossz ki, ne kémlelj ki és ne támadj meg.
+A 302-es szerver a saját királyságunk. Ha egy másik királyságban vagy, a képernyő tetején egy sárga szalag mutatja a számát. **Ha nincs szalag, akkor a 302-es szerveren vagy**, és a fenti szabályok érvényesek: ott senkit ne fossz ki, ne kémlelj ki és ne támadj meg.
 
 ![Sárga szalag a térkép tetején a királyság számával](@images/alliance/kingdom-ribbon.jpg)
 
-*Példa a Kingdom#295-ből. A 302-es szerveren Kingdom#302 áll rajta.*
+*A szalag csak más királyságokban jelenik meg. Ez a példa a Kingdom#295-ből való.*
 
 ### Karavánok: zárd ki a saját szerveredet
 

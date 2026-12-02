@@ -18,11 +18,11 @@ sidebar:
 
 ### Pārbaudi, kurā karalistē tu esi
 
-Kad skaties citas karalistes karti, ekrāna augšā dzeltena lente rāda tās numuru. Ja tur rakstīts **Kingdom#302**, ir spēkā augstāk minētie noteikumi: tur nevienu neaplaupi, neizlūko un neuzbrūc.
+Serveris 302 ir mūsu mājas karaliste. Kad esi citā karalistē, ekrāna augšā dzeltena lente rāda tās numuru. **Ja lentes nav, tu esi serverī 302**, un ir spēkā augstāk minētie noteikumi: tur nevienu neaplaupi, neizlūko un neuzbrūc.
 
 ![Dzeltena lente kartes augšā ar karalistes numuru](@images/alliance/kingdom-ribbon.jpg)
 
-*Piemērs no Kingdom#295. Serverī 302 tur būs Kingdom#302.*
+*Lente parādās tikai citās karalistēs. Šis piemērs ir no Kingdom#295.*
 
 ### Karavānas: izslēdz savu serveri
 
