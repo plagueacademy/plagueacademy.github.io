@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Kiekvieną savaitę mūsų aljansas gauna varžovą. Nuo **pirmadienio iki šeštadienio** kiekviena diena turi savo temą, o taškus gaunate už tos dienos veiklą. Kiekviena diena prasideda **00:00 UTC**.
+Kiekvieną savaitę mūsų aljansas gauna varžovą. Nuo **pirmadienio iki šeštadienio** kiekviena diena turi savo temą, o taškus gaunate už tos dienos veiklą. Kiekviena diena prasideda **00:00 serverio laiku**.
 
 :::tip[Auksinė taisyklė]
 **Taupykite daiktus jų dienai.** Herojų šukės, panaudotos pirmadienį, ar pagreitinimai, panaudoti ne tą dieną, Duel taškų neduoda.

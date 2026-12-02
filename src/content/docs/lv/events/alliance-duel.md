@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Katru nedēļu mūsu aliansei piešķir pretinieci. No **pirmdienas līdz sestdienai** katrai dienai ir sava tēma, un punktus iegūst par tās dienas darbībām. Katra diena sākas **00:00 UTC**.
+Katru nedēļu mūsu aliansei piešķir pretinieci. No **pirmdienas līdz sestdienai** katrai dienai ir sava tēma, un punktus iegūst par tās dienas darbībām. Katra diena sākas **00:00 pēc servera laika**.
 
 :::tip[Zelta likums]
 **Krāj lietas to dienai.** Varoņu lauskas pirmdienā vai paātrinājumi nepareizajā dienā nedod Duel punktus.

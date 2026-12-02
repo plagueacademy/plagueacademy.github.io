@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Cada semana nuestra alianza se enfrenta a otra alianza. De **lunes a sábado** cada día tiene su propio tema, y consigues puntos haciendo la actividad de ese día. Cada día empieza a las **00:00 UTC**.
+Cada semana nuestra alianza se enfrenta a otra alianza. De **lunes a sábado** cada día tiene su propio tema, y consigues puntos haciendo la actividad de ese día. Cada día empieza a las **00:00 hora del servidor**.
 
 :::tip[La regla de oro]
 **Guarda cada objeto para su día.** Fragmentos de héroe usados un lunes, o aceleradores usados el día equivocado, no dan puntos del Duel.

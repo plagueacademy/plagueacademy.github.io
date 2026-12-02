@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-A szövetségünk minden héten kap egy ellenfelet. **Hétfőtől szombatig** minden napnak saját témája van, és az adott nap tevékenységéért kapsz pontot. Minden nap **00:00 UTC**-kor kezdődik.
+A szövetségünk minden héten kap egy ellenfelet. **Hétfőtől szombatig** minden napnak saját témája van, és az adott nap tevékenységéért kapsz pontot. Minden nap szerveridő szerint **00:00**-kor kezdődik.
 
 :::tip[Az aranyszabály]
 **Minden tárgyat a saját napjára tartogass.** A hétfőn elhasznált hősszilánkok vagy a rossz napon használt gyorsítók nem adnak Duel pontot.

@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Every week our alliance is matched against another alliance. From **Monday to Saturday** each day has its own theme, and you score points by doing that day's activity. Each day starts at **00:00 UTC**.
+Every week our alliance is matched against another alliance. From **Monday to Saturday** each day has its own theme, and you score points by doing that day's activity. Each day starts at **00:00 server time**.
 
 :::tip[The golden rule]
 **Save items for their day.** Hero shards used on a Monday, or speedups used on the wrong day, give no Duel points.
