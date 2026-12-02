@@ -11,3 +11,7 @@ Sīkumi, ko var darīt katrs dalībnieks. Katrs no tiem palīdz visai aliansei.
 - **Izmanto alianses palīdzību.** Nospied palīdzību katrai būvniecībai un pētījumam un palīdzi arī citiem. Skat. [vispirms palīdzība, tad paātrinājumi](/lv/alliance/help-and-speedups/).
 - **Piedalies alianses pētījumos.** Tie padara stiprākus visus.
 - **Novieto pilsētu tuvu pulcēšanās punktam.** Tad vari ātri pievienoties uzbrukumiem, un mēs varam aizsargāt cits citu.
+
+## Tava pilsēta
+
+- **Ja vari, nopērc VIP par dimantiem (10 000).** Tas visu paātrina un katru dienu dod bezmaksas resursus.

@@ -11,3 +11,7 @@ Small things every member can do. Each one helps the whole alliance.
 - **Use alliance help.** Tap Help on every construction and research, and help others too. See [help first, then speed up](/alliance/help-and-speedups/).
 - **Do the alliance research.** It makes everyone stronger.
 - **Move your city close to the assembly point.** Then you can join rallies quickly and we can defend each other.
+
+## Your own city
+
+- **Buy VIP with diamonds (10,000) if you can.** It speeds things up and gives you free resources every day.

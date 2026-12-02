@@ -11,3 +11,7 @@ Cosas pequeñas que cualquier miembro puede hacer. Cada una ayuda a toda la alia
 - **Usa la ayuda de la alianza.** Pide ayuda en cada construcción e investigación, y ayuda tú también. Mira [primero ayuda, después acelera](/es/alliance/help-and-speedups/).
 - **Haz la investigación de la alianza.** Nos hace más fuertes a todos.
 - **Mueve tu ciudad cerca del punto de reunión.** Así puedes unirte rápido a los ataques en grupo y podemos defendernos unos a otros.
+
+## Tu propia ciudad
+
+- **Compra el VIP con diamantes (10.000) si puedes.** Acelera todo y te da recursos gratis cada día.

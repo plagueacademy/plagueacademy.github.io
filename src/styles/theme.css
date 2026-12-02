@@ -105,6 +105,26 @@ starlight-lang-select select {
 	}
 }
 
+/* Phone menu button: on the left, styled like the language picker */
+@media (max-width: 50rem) {
+	.sl-menu-button {
+		inset-inline-start: var(--sl-nav-pad-x);
+		inset-inline-end: auto;
+		background: none;
+		color: var(--chalk);
+		border: 1px solid var(--rule);
+		border-radius: 4px;
+		box-shadow: none;
+	}
+	.sl-menu-button:has(~ :popover-open) {
+		background: var(--ward-raised);
+	}
+	[data-has-sidebar] .page > header.header {
+		padding-inline-end: var(--sl-nav-pad-x);
+		padding-inline-start: calc(var(--sl-nav-pad-x) + var(--sl-menu-button-size) + 0.75rem);
+	}
+}
+
 /* ---------- Type ---------- */
 h1#_top,
 .sl-markdown-content :is(h1, h2, h3, h4) {
