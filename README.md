@@ -1,6 +1,6 @@
 # Last Asylum: Plague Guide
 
-Tips & tricks for our alliance in **English, Russian, Latvian, Hungarian, Spanish and Korean**.
+Tips & tricks for our alliance in **English, Russian, Latvian, Lithuanian, Hungarian, Spanish and Korean**.
 Built with [Astro Starlight](https://starlight.astro.build), hosted on GitHub Pages.
 
 ## Adding or changing a tip

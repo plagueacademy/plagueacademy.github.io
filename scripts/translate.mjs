@@ -20,6 +20,7 @@ import Anthropic from '@anthropic-ai/sdk';
 const LANGS = {
 	ru: 'Russian',
 	lv: 'Latvian',
+	lt: 'Lithuanian',
 	hu: 'Hungarian',
 	es: 'Spanish',
 	ko: 'Korean',
