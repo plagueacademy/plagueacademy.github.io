@@ -53,7 +53,3 @@ Personal **Hell Nurse** challenges plus **Alliance Boss** challenges. Your perso
 - Join the Alliance Boss rallies, but keep an eye on how many troops you have left.
 
 Never wear out your army just to beat a higher difficulty. Keep enough soldiers for other events.
-
-## Crystal Cluster Valley
-
-- Focus on collecting the crystals, and use your skills.

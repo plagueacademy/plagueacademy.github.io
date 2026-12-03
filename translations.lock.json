@@ -47,6 +47,14 @@
     "es": "60f7597a7b5bfbd6",
     "ko": "60f7597a7b5bfbd6"
   },
+  "events/crystal-cluster-valley.md": {
+    "ru": "d897e399b51156f2",
+    "lv": "d897e399b51156f2",
+    "lt": "d897e399b51156f2",
+    "hu": "d897e399b51156f2",
+    "es": "d897e399b51156f2",
+    "ko": "d897e399b51156f2"
+  },
   "events/demon-king.md": {
     "ru": "bbc96b7ce9f1e9e8",
     "lv": "bbc96b7ce9f1e9e8",
@@ -54,6 +62,14 @@
     "hu": "bbc96b7ce9f1e9e8",
     "es": "bbc96b7ce9f1e9e8",
     "ko": "bbc96b7ce9f1e9e8"
+  },
+  "events/elixir-scramble.md": {
+    "ru": "0c263f7e1ff5eb84",
+    "lv": "0c263f7e1ff5eb84",
+    "lt": "0c263f7e1ff5eb84",
+    "hu": "0c263f7e1ff5eb84",
+    "es": "0c263f7e1ff5eb84",
+    "ko": "0c263f7e1ff5eb84"
   },
   "events/kingdom-war.md": {
     "ru": "7d2fdfe111cd882f",
@@ -64,12 +80,12 @@
     "ko": "7d2fdfe111cd882f"
   },
   "events/other-events.md": {
-    "ru": "9680cacf5182f272",
-    "lv": "9680cacf5182f272",
-    "lt": "9680cacf5182f272",
-    "hu": "9680cacf5182f272",
-    "es": "9680cacf5182f272",
-    "ko": "9680cacf5182f272"
+    "ru": "e8e78ce7e85e3e99",
+    "lv": "e8e78ce7e85e3e99",
+    "lt": "e8e78ce7e85e3e99",
+    "hu": "e8e78ce7e85e3e99",
+    "es": "e8e78ce7e85e3e99",
+    "ko": "e8e78ce7e85e3e99"
   },
   "events/royal-city-scramble.md": {
     "ru": "0427dadef2466f41",

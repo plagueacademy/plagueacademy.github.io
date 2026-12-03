@@ -53,7 +53,3 @@ Desafíos personales de **Hell Nurse** y desafíos de **Alliance Boss**. Tu prog
 - Únete a los ataques en grupo contra el Alliance Boss, pero vigila cuántas tropas te quedan.
 
 Nunca agotes tu ejército solo para superar una dificultad más alta. Guarda soldados suficientes para otros eventos.
-
-## Crystal Cluster Valley
-
-- Céntrate en recoger cristales y usa tus habilidades.

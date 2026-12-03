@@ -53,7 +53,3 @@ Személyes **Hell Nurse** kihívások és **Alliance Boss** kihívások. A szem�
 - Vegyél részt az Alliance Boss csapattámadásokban, de figyeld, mennyi csapatod maradt.
 
 Soha ne merítsd ki a seregedet csak egy nehezebb fokozat kedvéért. Hagyj elég katonát más eseményekre.
-
-## Crystal Cluster Valley
-
-- Koncentrálj a kristályok gyűjtésére, és használd a képességeidet.

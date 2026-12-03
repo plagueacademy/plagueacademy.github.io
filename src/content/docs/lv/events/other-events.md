@@ -53,7 +53,3 @@ Personīgie **Hell Nurse** izaicinājumi un **Alliance Boss** izaicinājumi. Tav
 - Piedalies Alliance Boss uzbrukumos, bet seko, cik karaspēka tev palicis.
 
 Nekad neiztērē visu armiju tikai augstākas grūtības dēļ. Paturi pietiekami daudz karavīru citiem notikumiem.
-
-## Crystal Cluster Valley
-
-- Koncentrējies uz kristālu vākšanu un izmanto prasmes.

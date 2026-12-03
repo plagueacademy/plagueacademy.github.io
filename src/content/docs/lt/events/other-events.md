@@ -53,7 +53,3 @@ Asmeniniai **Hell Nurse** iššūkiai ir **Alliance Boss** iššūkiai. Jūsų a
 - Dalyvaukite Alliance Boss puolimuose, bet stebėkite, kiek karių jums liko.
 
 Niekada neišeikvokite visos armijos vien dėl aukštesnio sunkumo. Pasilikite pakankamai karių kitiems renginiams.
-
-## Crystal Cluster Valley
-
-- Susitelkite į kristalų rinkimą ir naudokite įgūdžius.
