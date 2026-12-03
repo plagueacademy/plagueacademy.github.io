@@ -4,7 +4,7 @@ description: "Szövetségünk szabályai, eseményútmutatók és tippek a Last 
 tableOfContents: false
 hero:
   title: "Szövetségi kézikönyv"
-  tagline: "Szövetségünk tagjainak a 302-es szerveren: a szabályaink, valamint gyakorlati tippek eseményekhez, hősökhöz és fejlődéshez. A nyelvet az oldal tetején válthatod."
+  tagline: "Tippek és trükkök a Last Asylum: Plague játékhoz, a saját nyelveden. A nyelvet az oldal tetején válthatod."
 ---
 
 :::danger[302-es szerver]
@@ -28,8 +28,6 @@ Soha ne fossz ki karavánokat és Covert Operations küldetéseket a 302-es szer
 
 ## Erről a kézikönyvről
 
-**Kinek szól:** szövetségünk minden tagjának, a teljesen új játékosoktól a tapasztaltakig.
+Azért készítettük ezt a kézikönyvet, hogy egy helyen gyűjtsük össze a megtanult tippeket és trükköket, azokon a nyelveken, amelyeken a játékosaink beszélnek. Így a nyelv nem akadály, és együtt fejlődhetünk.
 
-**Mire való:** a szabályaink és az összegyűjtött tippek egy helyen és a saját nyelveden, hogy mindenki ugyanazok szerint a szabályok szerint játsszon, és többet hozzon ki minden eseményből.
-
-**Szabályok és tippek:** a szabályok mindenkire vonatkoznak. A tippek ajánlások. Ha a játékban valami másképp néz ki, mint itt, a játéknak van igaza; szólj egy R4-nek vagy R5-nek, hogy javíthassuk.
+Főleg kezdőknek és középhaladó játékosoknak szól, de bárki szívesen olvashatja, akinek hasznos.

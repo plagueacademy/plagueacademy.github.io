@@ -4,7 +4,7 @@ description: "Reglas, guías de eventos y consejos para nuestra alianza en Last 
 tableOfContents: false
 hero:
   title: "Manual de la alianza"
-  tagline: "Para los miembros de nuestra alianza en el servidor 302: nuestras reglas y consejos prácticos sobre eventos, héroes y progreso. Cambia el idioma arriba de la página."
+  tagline: "Trucos y consejos para Last Asylum: Plague en tu idioma. Cambia el idioma arriba de la página."
 ---
 
 :::danger[Servidor 302]
@@ -28,8 +28,6 @@ Nunca saquees caravanas ni Covert Operations del servidor 302, y nunca espíes n
 
 ## Sobre este manual
 
-**Para quién es:** para todos los miembros de nuestra alianza, desde jugadores recién llegados hasta veteranos.
+Hicimos este manual para reunir en un solo sitio los trucos y consejos que hemos aprendido, en los idiomas que hablan nuestros jugadores, para que el idioma no sea una barrera y podamos crecer juntos.
 
-**Para qué sirve:** nuestras reglas y los consejos que hemos aprendido, en un solo lugar y en tu idioma, para que todos juguemos con las mismas reglas y saquemos más de cada evento.
-
-**Reglas y consejos:** las reglas son para todos. Los consejos son recomendaciones. Si algo en el juego se ve distinto de lo que pone aquí, el juego tiene razón; avisa a un R4 o R5 para que lo corrijamos.
+Está escrito sobre todo para principiantes y jugadores de nivel medio, pero cualquiera a quien le sea útil puede leerlo.

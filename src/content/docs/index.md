@@ -4,7 +4,7 @@ description: "Rules, event guides and tips for our alliance in Last Asylum Plagu
 tableOfContents: false
 hero:
   title: "Alliance handbook"
-  tagline: "For members of our alliance on server 302: our rules, plus practical tips for events, heroes and growth. Switch language at the top of the page."
+  tagline: "Tips and tricks for Last Asylum: Plague, in your language. Switch language at the top of the page."
 ---
 
 :::danger[Server 302]
@@ -28,8 +28,6 @@ Never plunder caravans or Covert Operations on server 302, and never scout or at
 
 ## About this handbook
 
-**Who it's for:** every member of our alliance, from brand-new players to veterans.
+We made this handbook to gather the tips and tricks we've learned in one place, in the languages our players speak, so that language isn't a barrier and we can grow together.
 
-**What it's for:** our rules and the tips we've learned, in one place and in your own language, so everyone plays by the same rules and gets more out of every event.
-
-**Rules and tips:** the rules apply to everyone. The tips are advice. If something in the game looks different from what's written here, the game is right; please tell an R4 or R5 so we can fix it.
+It's written mainly for beginners and mid-level players, but anyone who finds it useful is welcome to read it.

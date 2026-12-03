@@ -4,7 +4,7 @@ description: "Mūsu alianses noteikumi, notikumu ceļveži un padomi spēlei Las
 tableOfContents: false
 hero:
   title: "Alianses rokasgrāmata"
-  tagline: "Mūsu alianses dalībniekiem serverī 302: mūsu noteikumi un praktiski padomi par notikumiem, varoņiem un attīstību. Valodu var mainīt lapas augšā."
+  tagline: "Padomi un knifi spēlei Last Asylum: Plague tavā valodā. Valodu var mainīt lapas augšā."
 ---
 
 :::danger[Serveris 302]
@@ -28,8 +28,6 @@ Nekad neaplaupiet karavānas un Covert Operations serverī 302 un nekad neizlūk
 
 ## Par šo rokasgrāmatu
 
-**Kam tā domāta:** katram mūsu alianses dalībniekam, no pilnīgi jauniem spēlētājiem līdz pieredzējušiem.
+Mēs izveidojām šo rokasgrāmatu, lai vienuviet apkopotu uzkrātos padomus un knifus valodās, kurās runā mūsu spēlētāji. Tā valoda netraucē, un mēs varam augt kopā.
 
-**Kāpēc tā ir:** mūsu noteikumi un uzkrātie padomi vienuviet un tavā valodā, lai visi spēlētu pēc vieniem noteikumiem un iegūtu vairāk no katra notikuma.
-
-**Noteikumi un padomi:** noteikumi attiecas uz visiem. Padomi ir ieteikumi. Ja spēlē kaut kas izskatās citādi nekā šeit, taisnība ir spēlei; pasaki R4 vai R5, lai mēs to izlabotu.
+Tā ir rakstīta galvenokārt iesācējiem un vidēja līmeņa spēlētājiem, bet to laipni aicināts lasīt ikviens, kam tā noder.
