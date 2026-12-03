@@ -61,6 +61,7 @@ Kiekvieną savaitę mūsų aljansas gauna varžovą. Nuo **pirmadienio iki šeš
 - **Muškite langelius.** Puolant karius žemėlapio langeliuose ištvermė nenaudojama, ir kariai visada žūsta.
 - Po atstatymo tobulinkite ekipuotę, kad gautumėte taškų ir ekipuotės renginyje. Žr. [Herojai ir ekipuotė](/lt/heroes/gear/).
 - **Nuimkite herojus nuo sienų ir įjunkite skydą.** Šiandien varžovų aljansas puola ir mus.
+- **Šiandien nesiųskite karių rinkti išteklių.** Žemėlapyje esančius karius puola.
 - Laikykitės mūsų [serverio 302 taisyklių](/lt/alliance/rules/).
 
 ## Daugiau taškų: derinkite su Survival Battle etapu

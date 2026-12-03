@@ -61,6 +61,7 @@ Cada semana nuestra alianza se enfrenta a otra alianza. De **lunes a sábado** c
 - **Golpea casillas.** Atacar tropas en las casillas del mapa no gasta energía y siempre mata tropas.
 - Mejora tu equipo después del reinicio para puntuar también en el evento de equipo. Mira [Héroes y equipo](/es/heroes/gear/).
 - **Quita a tus héroes de las murallas y pon un escudo.** La alianza rival también nos ataca hoy.
+- **Hoy no envíes tropas a recolectar.** Atacan a las tropas que están en el mapa.
 - Respeta nuestras [reglas del servidor 302](/es/alliance/rules/).
 
 ## Más puntos: coincide con la ronda de Survival Battle

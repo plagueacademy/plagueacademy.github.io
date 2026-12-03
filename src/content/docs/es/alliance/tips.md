@@ -16,6 +16,7 @@ Cosas pequeñas que cualquier miembro puede hacer. Cada una ayuda a toda la alia
 
 - **Compra el VIP con diamantes (10.000) si puedes.** Acelera todo y te da recursos gratis cada día.
 - **Visita tu Sanctuary cada 2 horas** cuando puedas, para recoger Raven Fruit, aceleradores, Antitoxin y Gearstone.
+- **¿Vas a estar mucho tiempo fuera? Envía tus tropas a recolectar.** Pero no el sábado (día 6 del [Alliance Duel](/events/alliance-duel/)): atacan a las tropas que recolectan.
 - **No abras los suministros de recursos de tu bolsa si no los necesitas.** Con niveles de Sanctuary más altos dan más recursos.
 
 ![Suministros de recursos (los sacos) en la pestaña Resource de la bolsa](@images/alliance/bag-resource-supplies.jpg)

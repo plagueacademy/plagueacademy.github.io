@@ -61,6 +61,7 @@ A szövetségünk minden héten kap egy ellenfelet. **Hétfőtől szombatig** mi
 - **Üss mezőket.** A térképmezőkön lévő csapatok megtámadása nem kerül állóképességbe, és mindig öl csapatot.
 - A reset után fejleszd a felszerelésedet, hogy a felszerelés-eseményben is pontot szerezz. Lásd: [Hősök és felszerelés](/hu/heroes/gear/).
 - **Vedd le a hősöket a falakról, és kapcsolj pajzsot.** Ma az ellenfél szövetség is támad minket.
+- **Ma ne küldd ki a csapataidat gyűjteni.** A térképen lévő csapatokat megtámadják.
 - Tartsd be a [302-es szerverre vonatkozó szabályainkat](/hu/alliance/rules/).
 
 ## Több pont: igazodj a Survival Battle körhöz

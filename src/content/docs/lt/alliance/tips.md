@@ -16,6 +16,7 @@ Smulkmenos, kurias gali daryti kiekvienas narys. Kiekviena iš jų padeda visam 
 
 - **Jei galite, nusipirkite VIP už deimantus (10 000).** Jis viską pagreitina ir kasdien duoda nemokamų išteklių.
 - **Užsukite į savo Sanctuary kas 2 valandas**, kai galite, kad surinktumėte Raven Fruit, pagreitinimus, Antitoxin ir Gearstone.
+- **Ilgai nebūsite žaidime? Išsiųskite karius rinkti išteklių.** Bet ne šeštadienį (6-ąją [Alliance Duel](/events/alliance-duel/) dieną): renkančius išteklius karius puola.
 - **Neatidarykite išteklių atsargų krepšyje, jei jų nereikia.** Aukštesniuose Sanctuary lygiuose jos duoda daugiau išteklių.
 
 ![Išteklių atsargos (maišai) krepšio skirtuke Resource](@images/alliance/bag-resource-supplies.jpg)

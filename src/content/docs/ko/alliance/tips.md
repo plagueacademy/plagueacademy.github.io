@@ -16,6 +16,7 @@ sidebar:
 
 - **가능하면 다이아몬드(10,000)로 VIP를 구매하세요.** 성장을 빠르게 해 주고 매일 무료 자원을 줍니다.
 - 가능하면 **2시간마다 Sanctuary에 들러** Raven Fruit, 가속 아이템, Antitoxin, Gearstone을 받으세요.
+- **오랫동안 접속하지 못한다면 병력을 채집에 보내세요.** 단, 토요일([Alliance Duel](/events/alliance-duel/) 6일차)에는 보내지 마세요. 채집 중인 병력이 공격당합니다.
 - **꼭 필요할 때가 아니면 가방의 자원 보급품을 열지 마세요.** Sanctuary 레벨이 높을수록 더 많은 자원을 줍니다.
 
 ![가방 Resource 탭의 자원 보급품(자루)](@images/alliance/bag-resource-supplies.jpg)

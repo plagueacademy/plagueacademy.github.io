@@ -61,6 +61,7 @@ Katru nedēļu mūsu aliansei piešķir pretinieci. No **pirmdienas līdz sestdi
 - **Sit lauciņus.** Uzbrukums karaspēkam kartes lauciņos netērē izturību un vienmēr nogalina karaspēku.
 - Uzlabo ekipējumu pēc atiestatīšanas, lai iegūtu punktus arī ekipējuma notikumā. Skat. [Varoņi un ekipējums](/lv/heroes/gear/).
 - **Noņem varoņus no sienām un ieslēdz vairogu.** Pretinieku alianse šodien arī uzbrūk mums.
+- **Šodien nesūti karaspēku vākt resursus.** Karaspēkam kartē uzbrūk.
 - Ievēro mūsu [servera 302 noteikumus](/lv/alliance/rules/).
 
 ## Vairāk punktu: saskaņo ar Survival Battle kārtu

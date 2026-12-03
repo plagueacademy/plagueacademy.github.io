@@ -61,6 +61,7 @@ Every week our alliance is matched against another alliance. From **Monday to Sa
 - **Hit tiles.** Attacking troops on map tiles costs no stamina and always kills troops.
 - Upgrade your gear after the reset to also score in the gear event. See [Heroes and gear](/heroes/gear/).
 - **Take your heroes off the walls and put up a shield.** The enemy alliance attacks us today too.
+- **Don't send troops gathering today.** Troops out on the map get attacked.
 - Follow our [server 302 rules](/alliance/rules/).
 
 ## Score more: match the Survival Battle round

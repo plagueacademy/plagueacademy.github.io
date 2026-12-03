@@ -16,6 +16,7 @@ Sīkumi, ko var darīt katrs dalībnieks. Katrs no tiem palīdz visai aliansei.
 
 - **Ja vari, nopērc VIP par dimantiem (10 000).** Tas visu paātrina un katru dienu dod bezmaksas resursus.
 - **Apmeklē savu Sanctuary ik pēc 2 stundām**, kad vari, lai savāktu Raven Fruit, paātrinājumus, Antitoxin un Gearstone.
+- **Būsi ilgi prom? Sūti karaspēku vākt resursus.** Bet ne sestdien ([Alliance Duel](/events/alliance-duel/) 6. dienā): resursus vācošam karaspēkam uzbrūk.
 - **Neatver resursu krājumus somā, ja tie nav vajadzīgi.** Augstākos Sanctuary līmeņos tie dod vairāk resursu.
 
 ![Resursu krājumi (maisi) somas cilnē Resource](@images/alliance/bag-resource-supplies.jpg)
