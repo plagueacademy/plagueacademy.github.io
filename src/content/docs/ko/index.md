@@ -1,7 +1,7 @@
 ---
 title: "환영합니다"
 description: "Last Asylum: Plague 우리 연맹의 규칙, 이벤트 가이드와 팁."
-template: splash
+tableOfContents: false
 hero:
   title: "연맹 핸드북"
   tagline: "우리 규칙, 이벤트별 할 일, 다음에 건설하고 연구할 것. 언어는 페이지 맨 위에서 바꿀 수 있습니다."

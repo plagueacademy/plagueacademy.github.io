@@ -1,7 +1,7 @@
 ---
 title: "Laipni lūdzam"
 description: "Mūsu alianses noteikumi, notikumu ceļveži un padomi spēlei Last Asylum: Plague."
-template: splash
+tableOfContents: false
 hero:
   title: "Alianses rokasgrāmata"
   tagline: "Mūsu noteikumi, kas jādara katrā notikumā un ko būvēt un pētīt tālāk. Valodu var mainīt lapas augšā."

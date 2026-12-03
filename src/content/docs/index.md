@@ -1,7 +1,7 @@
 ---
 title: "Welcome"
 description: "Rules, event guides and tips for our alliance in Last Asylum Plague."
-template: splash
+tableOfContents: false
 hero:
   title: "Alliance handbook"
   tagline: "Our rules, what to do in each event, and what to build and research next. Switch language at the top of the page."

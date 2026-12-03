@@ -1,7 +1,7 @@
 ---
 title: "Sveiki atvykę"
 description: "Mūsų aljanso taisyklės, renginių gidai ir patarimai žaidimui Last Asylum: Plague."
-template: splash
+tableOfContents: false
 hero:
   title: "Aljanso vadovas"
   tagline: "Mūsų taisyklės, ką daryti kiekviename renginyje ir ką statyti bei tyrinėti toliau. Kalbą galite pakeisti puslapio viršuje."

@@ -1,7 +1,7 @@
 ---
 title: "Üdvözlünk"
 description: "Szövetségünk szabályai, eseményútmutatók és tippek a Last Asylum: Plague játékhoz."
-template: splash
+tableOfContents: false
 hero:
   title: "Szövetségi kézikönyv"
   tagline: "A szabályaink, mit kell csinálni az egyes eseményeken, és mit érdemes legközelebb építeni és kutatni. A nyelvet az oldal tetején válthatod."

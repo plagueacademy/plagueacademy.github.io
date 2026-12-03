@@ -1,7 +1,7 @@
 ---
 title: "Bienvenido"
 description: "Reglas, guías de eventos y consejos para nuestra alianza en Last Asylum: Plague."
-template: splash
+tableOfContents: false
 hero:
   title: "Manual de la alianza"
   tagline: "Nuestras reglas, qué hacer en cada evento y qué construir e investigar después. Cambia el idioma arriba de la página."
