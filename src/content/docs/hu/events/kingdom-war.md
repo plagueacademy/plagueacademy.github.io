@@ -9,7 +9,7 @@ A királyságunk egy másik királysággal harcol (KvK). **Vasárnaptól péntek
 
 ## Minden nap
 
-- **Foszd ki az ellenséges szerver karavánjait és Covert Operations küldetéseit.** Olyan karavánt válassz, amit még nem fosztottak ki. Lásd: [Alliance Caravan](/hu/events/alliance-caravan/).
+- **Foszd ki az ellenséges szerver karavánjait és Covert Operations küldetéseit.** Olyan karavánt válassz, amit még nem fosztottak ki. Lásd: [Karavánok és fosztogatás](/hu/events/alliance-caravan/).
 - **Támadd meg a Demon King blightot 10-szer.** Lásd: [Demon King](/hu/events/demon-king/).
 - **Próbáld megnyerni a [Survival Battle](/hu/events/survival-battle/) eseményt**, ha tudod. Az első hely KvK pontot ad.
 

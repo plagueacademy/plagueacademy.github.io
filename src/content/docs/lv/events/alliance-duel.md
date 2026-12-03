@@ -48,21 +48,29 @@ Katru nedēļu mūsu aliansei piešķir pretinieci. No **pirmdienas līdz sestdi
 
 ## 5. diena (piektdiena): sagatavošanās
 
-**Izmanto šodien:** apmācības paātrinājumus.
+**Izmanto šodien:** apmācības paātrinājumus. Šodien punktus dod arī būvniecības un pētījumu paātrinājumi, kā arī Might pieaugums no ēkām un pētījumiem.
 
 - Koncentrējies uz **karaspēka paaugstināšanu**. Šodien tā dod visvairāk punktu. Jaunu karaspēku apmāci tikai tad, kad vairs nav ko paaugstināt.
 - Saņem Falcon Quests, ko paturēji ceturtdien.
 
 ## 6. diena (sestdiena): reids
 
-**Izmanto šodien:** UR Caravans, UR Covert Operations.
+**Izmanto šodien:** UR Caravans, UR Covert Operations un jebkurus paātrinājumus (būvniecības, pētījumu, apmācības, ārstēšanas).
 
 - Uzbrūc **pretinieku alianses** spēlētājiem. Viņi dod daudz vairāk punktu nekā jebkurš cits.
 - **Sit lauciņus.** Uzbrukums karaspēkam kartes lauciņos netērē izturību un vienmēr nogalina karaspēku.
 - Uzlabo ekipējumu pēc atiestatīšanas, lai iegūtu punktus arī ekipējuma notikumā. Skat. [Varoņi un ekipējums](/lv/heroes/gear/).
-- **Noņem varoņus no sienām un ieslēdz vairogu.** Pretinieku alianse šodien arī uzbrūk mums.
-- **Šodien nesūti karaspēku vākt resursus.** Karaspēkam kartē uzbrūk.
+- **Ieslēdz vairogu, kad esi beidzis uzbrukt.** Pretinieku alianse šodien arī uzbrūk mums. Uzbrukums dod War Frenzy, kas noņem vairogu un neļauj ieslēgt jaunu, kamēr tas nav beidzies.
+- **Šodien nesūti karaspēku vākt resursus.** Karaspēkam kartē uzbrūk, un vairogs to neaizsargā.
 - Ievēro mūsu [servera 302 noteikumus](/lv/alliance/rules/).
+
+:::caution[Varoņi uz sienām]
+Varoņi uz sienām aizsargā pilsētu reida laikā. Ja tava pilsēta ir vāja, apsver iespēju tos noņemt pirms reida. Stiprāki spēlētāji var tos atstāt.
+:::
+
+## Atbloķē lielākās lādes
+
+Alliance Duel pētījumu kokā izpēti **Super Rewards** un **Top Rewards**. Tie atbloķē papildu personīgās balvu lādes. Bez tiem tev var pietikt punktu augstākajām lādēm, bet tās nevarēsi saņemt.
 
 ## Vairāk punktu: saskaņo ar Survival Battle kārtu
 

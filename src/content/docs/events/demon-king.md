@@ -16,6 +16,7 @@ Solo bosses on the World Map. There are **3 different Demon Kings**, a Warrior, 
 - **Leave out tanks.** The Demon King doesn't fight back, so tanks add nothing. Use only damage (DPS) and support heroes.
 - **Put your best gear and armor on the 5 heroes** you send.
 - **Attack right after another attack**, while the **War Frenzy** buff from it is still active.
+- War Frenzy removes an active shield and stops you from putting up a new one until it wears off. Be careful with it on Saturday.
 
 ## Use the right heroes
 

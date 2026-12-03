@@ -1,11 +1,15 @@
 ---
-title: "Alliance Caravan"
+title: "Karavánok és fosztogatás"
 description: "Mely karavánokat érdemes kifosztani a Kingdom War pontokért."
 sidebar:
   order: 3
 ---
 
-Minden nap szerveridő szerint 00:00-kor elindul egy karaván. Útközben más játékosok kifoszthatják, és te is kifoszthatod az övékét. Naponta **4 fosztási kísérleted** van.
+A saját karavánjaidat a **Caravan Trade** képernyőről küldöd. Útközben más játékosok kifoszthatják őket, és te is kifoszthatod az övékét. Naponta **4 fosztási kísérleted** van.
+
+:::note
+A szövetség által szervezett **Alliance Caravan** (kocsissal és utasokkal) külön esemény, azt itt nem tárgyaljuk.
+:::
 
 ## Mit foszts ki
 

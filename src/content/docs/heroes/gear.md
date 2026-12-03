@@ -23,9 +23,9 @@ DPS 1 is your strongest damage hero.
 Tap a piece of gear to open it. It has two tabs:
 
 - **Upgrade:** raises the gear's level with the **Enhance** button. Always start here.
-- **Promote:** adds a star (★). It unlocks once the gear reaches **level 10**. The star goals in the tables below are promotions.
+- **Promote:** adds a star (★). It unlocks once the gear reaches **level 10** and your **Gear Workshop** is at **level 20**. The star goals in the tables below are promotions.
 
-To promote UR gear you need a **Gear Blueprint UR** (the scroll icon in the cost line). It's only sold in the **Honor Shop**, so spend your Honor Shop coins on blueprints.
+To promote UR gear you need a **Gear Blueprint UR** (the scroll icon in the cost line). The main source is the **Honor Shop**, so spend your Honor Shop coins on blueprints. They also turn up in the **Strange Bazaar** and some events. The 5th star needs an **MR** blueprint instead.
 
 ![The Promote tab of a UR gear piece, with the Gear Blueprint UR in the cost line](@images/heroes/gear-promote.jpg)
 
@@ -39,6 +39,7 @@ To promote UR gear you need a **Gear Blueprint UR** (the scroll icon in the cost
 - **Tanks:** boots and armor (defense) first.
 - Levels up to 40 are cheap, so raise the 4 core pieces evenly first.
 - Spend star materials on the **DPS 1 sword** first. The tanks' sword and gloves come last.
+- The phases below are a recommended order, not the only right one. The level goals are for **UR** gear; SSR gear has a lower level cap.
 
 ## Phase 1: core pieces to level 40
 

@@ -23,7 +23,7 @@ sidebar:
 - Pastatykite herojus ant sienos, kad jie atremtų bangas.
 
 :::caution[Prieš 6-ąją Duel dieną]
-Nuimkite herojus nuo sienos prieš šeštadienio [Alliance Duel](/lt/events/alliance-duel/) reidą.
+Jei jūsų miestas silpnas, apsvarstykite, ar nenuimti herojų nuo sienos prieš šeštadienio [Alliance Duel](/lt/events/alliance-duel/) reidą. Stipresni žaidėjai gali juos palikti.
 :::
 
 ## Thief Hunt

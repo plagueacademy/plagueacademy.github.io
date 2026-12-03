@@ -9,7 +9,7 @@ sidebar:
 
 ## 매일
 
-- **적 서버의 캐러밴과 Covert Operations를 약탈하세요.** 아직 약탈되지 않은 캐러밴을 고르세요. [Alliance Caravan](/ko/events/alliance-caravan/)을 참고하세요.
+- **적 서버의 캐러밴과 Covert Operations를 약탈하세요.** 아직 약탈되지 않은 캐러밴을 고르세요. [캐러밴과 약탈](/ko/events/alliance-caravan/)을 참고하세요.
 - **Demon King blight를 10번 공격하세요.** [Demon King](/ko/events/demon-king/)을 참고하세요.
 - 할 수 있다면 **[Survival Battle](/ko/events/survival-battle/)에서 1등을 노리세요.** 1위는 KvK 점수를 줍니다.
 

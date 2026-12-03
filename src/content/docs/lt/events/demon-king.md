@@ -16,6 +16,7 @@ Pavieniai bosai pasaulio žemėlapyje. Yra **3 skirtingi Demon King**: Warrior, 
 - **Neimkite tankų.** Demon King neatsako smūgiu, todėl tankai nieko neprideda. Naudokite tik žalos (DPS) ir palaikymo herojus.
 - **Uždėkite geriausią ekipuotę ir šarvus 5 herojams**, kuriuos siunčiate.
 - **Pulkite iškart po kito puolimo**, kol dar veikia **War Frenzy** efektas.
+- War Frenzy nuima aktyvų skydą ir neleidžia įjungti naujo, kol nesibaigia. Šeštadienį būkite atsargūs.
 
 ## Naudokite tinkamus herojus
 

@@ -11,11 +11,13 @@ Cuando puedas, consigue todos los puntos que puedas para cobrar las recompensas.
 
 ## Ronda a ronda
 
+Las cifras de abajo son orientativas. Dependen de tu nivel y de tu progreso.
+
 ### Enhance Raven
 
 - Ten **120 de energía** al empezar la ronda, y guarda sin reclamar una de las recompensas gratis de **50 de energía** para reclamarla durante la ronda.
 - ¿No tienes suficiente energía? Puedes comprar **50 de energía dos veces al día**, por **150 diamantes** cada vez.
-- La energía se recupera: **1 cada 5 minutos**, unas 48 en una ronda de 4 horas. Gasta tu energía al principio y usa la que se recupere para completar los puntos de recompensa que falten al final de la ronda.
+- La energía se recupera: **1 cada 6 minutos**, unas 40 en una ronda de 4 horas. Gasta tu energía al principio y usa la que se recupere para completar los puntos de recompensa que falten al final de la ronda.
 
 ### Build Territory
 

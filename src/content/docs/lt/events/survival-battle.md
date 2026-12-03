@@ -11,11 +11,13 @@ Kai galite, surinkite kuo daugiau taškų, kad atsiimtumėte apdovanojimus.
 
 ## Etapas po etapo
 
+Skaičiai žemiau yra apytiksliai. Jie priklauso nuo jūsų lygio ir pažangos.
+
 ### Enhance Raven
 
 - Etapo pradžioje turėkite **120 ištvermės** ir palikite vieną iš nemokamų **50 ištvermės** apdovanojimų neatsiimtą, kad galėtumėte jį atsiimti etapo metu.
 - Trūksta ištvermės? Galite nusipirkti **50 ištvermės du kartus per dieną**, kiekvieną kartą už **150 deimantų**.
-- Ištvermė atsistato: **1 vienetas kas 5 minutes**, tai apie 48 per 4 valandų etapą. Išleiskite ištvermę pradžioje, o atsistačiusią panaudokite etapo pabaigoje, kad pasiektumėte likusius apdovanojimų slenksčius.
+- Ištvermė atsistato: **1 vienetas kas 6 minutes**, tai apie 40 per 4 valandų etapą. Išleiskite ištvermę pradžioje, o atsistačiusią panaudokite etapo pabaigoje, kad pasiektumėte likusius apdovanojimų slenksčius.
 
 ### Build Territory
 

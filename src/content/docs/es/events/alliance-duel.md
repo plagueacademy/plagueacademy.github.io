@@ -48,21 +48,29 @@ Cada semana nuestra alianza se enfrenta a otra alianza. De **lunes a sábado** c
 
 ## Día 5 (viernes): preparación
 
-**Usa hoy:** aceleradores de entrenamiento.
+**Usa hoy:** aceleradores de entrenamiento. Hoy también puntúan los aceleradores de construcción e investigación, y el Might que ganas con edificios e investigación.
 
 - Céntrate en **ascender tropas**. Hoy es lo que más puntos da. Entrena tropas nuevas solo cuando no te quede nada que ascender.
 - Cobra las Falcon Quests que guardaste el jueves.
 
 ## Día 6 (sábado): asalto
 
-**Usa hoy:** UR Caravans, UR Covert Operations.
+**Usa hoy:** UR Caravans, UR Covert Operations y aceleradores de todo tipo (construcción, investigación, entrenamiento, curación).
 
 - Ataca a los jugadores de la **alianza rival**. Dan muchos más puntos que cualquier otro.
 - **Golpea casillas.** Atacar tropas en las casillas del mapa no gasta energía y siempre mata tropas.
 - Mejora tu equipo después del reinicio para puntuar también en el evento de equipo. Mira [Héroes y equipo](/es/heroes/gear/).
-- **Quita a tus héroes de las murallas y pon un escudo.** La alianza rival también nos ataca hoy.
-- **Hoy no envíes tropas a recolectar.** Atacan a las tropas que están en el mapa.
+- **Pon un escudo cuando termines de atacar.** La alianza rival también nos ataca hoy. Atacar te da War Frenzy, que quita tu escudo y no te deja poner otro hasta que se acaba.
+- **Hoy no envíes tropas a recolectar.** Atacan a las tropas que están en el mapa, y el escudo no las protege.
 - Respeta nuestras [reglas del servidor 302](/es/alliance/rules/).
+
+:::caution[Héroes en las murallas]
+Los héroes en las murallas defienden tu ciudad durante el asalto. Si tu ciudad es débil, plantéate quitarlos antes del asalto. Los jugadores más fuertes pueden dejarlos.
+:::
+
+## Desbloquea los cofres grandes
+
+En el árbol de investigación del Alliance Duel, investiga **Super Rewards** y **Top Rewards**. Desbloquean cofres de recompensa personales extra. Sin ellos puedes tener puntos de sobra para los cofres altos y aun así no poder reclamarlos.
 
 ## Más puntos: coincide con la ronda de Survival Battle
 

@@ -23,7 +23,7 @@ sidebar:
 - Tedd a hőseidet a falra, hogy visszaverjék a hullámokat.
 
 :::caution[A Duel 6. napja előtt]
-Vedd le a hőseidet a falról a szombati [Alliance Duel](/hu/events/alliance-duel/) portyázás előtt.
+Ha gyenge a városod, fontold meg, hogy a szombati [Alliance Duel](/hu/events/alliance-duel/) portyázás előtt leveszed a hőseidet a falról. Az erősebb játékosok rajta hagyhatják őket.
 :::
 
 ## Thief Hunt

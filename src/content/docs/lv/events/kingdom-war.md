@@ -9,7 +9,7 @@ Mūsu karaliste karo ar citu karalisti (KvK). No **svētdienas līdz piektdienai
 
 ## Katru dienu
 
-- **Aplaupi ienaidnieka servera karavānas un Covert Operations.** Izvēlies karavānas, kas vēl nav aplaupītas. Skat. [Alliance Caravan](/lv/events/alliance-caravan/).
+- **Aplaupi ienaidnieka servera karavānas un Covert Operations.** Izvēlies karavānas, kas vēl nav aplaupītas. Skat. [Karavānas un aplaupīšana](/lv/events/alliance-caravan/).
 - **Uzbrūc Demon King blight 10 reizes.** Skat. [Demon King](/lv/events/demon-king/).
 - **Mēģini uzvarēt [Survival Battle](/lv/events/survival-battle/)**, ja vari. Pirmā vieta dod KvK punktus.
 

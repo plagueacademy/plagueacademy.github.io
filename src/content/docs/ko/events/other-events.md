@@ -23,7 +23,7 @@ sidebar:
 - 영웅을 성벽에 배치해 웨이브를 막게 하세요.
 
 :::caution[Duel 6일차 전에]
-토요일 [Alliance Duel](/ko/events/alliance-duel/) 습격 전에 성벽에서 영웅을 다시 내리세요.
+도시가 약하다면 토요일 [Alliance Duel](/ko/events/alliance-duel/) 습격 전에 성벽에서 영웅을 내리는 것을 고려하세요. 강한 플레이어는 그대로 두어도 됩니다.
 :::
 
 ## Thief Hunt

@@ -16,6 +16,7 @@ Jefes individuales en el mapa del mundo. Hay **3 Demon King distintos**: un Warr
 - **No lleves tanques.** El Demon King no contraataca, así que los tanques no aportan nada. Usa solo héroes de daño (DPS) y de apoyo.
 - **Pon tu mejor equipo y armadura en los 5 héroes** que envías.
 - **Ataca justo después de otro ataque**, mientras el efecto **War Frenzy** siga activo.
+- War Frenzy quita el escudo activo y no te deja poner otro hasta que se acaba. Ten cuidado con esto el sábado.
 
 ## Usa los héroes adecuados
 

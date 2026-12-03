@@ -16,6 +16,7 @@ Egyéni bossok a világtérképen. **3 különböző Demon King** van: egy Warri
 - **Tankot ne vigyél.** A Demon King nem üt vissza, így a tankok semmit sem adnak hozzá. Csak sebzés (DPS) és támogató hősöket vigyél.
 - **A legjobb felszerelést és páncélt add arra az 5 hősre**, akiket küldesz.
 - **Közvetlenül egy másik támadás után támadj**, amíg a **War Frenzy** buff még aktív.
+- A War Frenzy leveszi az aktív pajzsot, és amíg tart, nem kapcsolhatsz újat. Szombaton vigyázz vele.
 
 ## Használd a megfelelő hősöket
 

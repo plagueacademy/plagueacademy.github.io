@@ -11,11 +11,13 @@ Ha tudsz, szerezz minél több pontot, hogy megkapd a jutalmakat.
 
 ## Körről körre
 
+Az alábbi számok csak irányadók. A szintedtől és a fejlettségedtől függnek.
+
 ### Enhance Raven
 
 - A kör kezdetén legyen **120 állóképességed**, és az egyik ingyenes **50 állóképességet** még ne vedd fel, hogy a kör alatt felvehesd.
 - Nincs elég állóképességed? Naponta **kétszer vehetsz 50 állóképességet**, alkalmanként **150 gyémántért**.
-- Az állóképesség visszatöltődik: **5 percenként 1**, ez egy 4 órás kör alatt nagyjából 48. Az állóképességet az elején költsd el, a visszatöltődöttet pedig a kör végén használd a maradék jutalomküszöbök teljesítésére.
+- Az állóképesség visszatöltődik: **6 percenként 1**, ez egy 4 órás kör alatt nagyjából 40. Az állóképességet az elején költsd el, a visszatöltődöttet pedig a kör végén használd a maradék jutalomküszöbök teljesítésére.
 
 ### Build Territory
 

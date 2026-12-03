@@ -23,7 +23,7 @@ sidebar:
 - Pon a tus héroes en la muralla para que defiendan contra las oleadas.
 
 :::caution[Antes del día 6 del Duel]
-Quita a tus héroes de la muralla antes del asalto del [Alliance Duel](/es/events/alliance-duel/) del sábado.
+Si tu ciudad es débil, plantéate quitar a tus héroes de la muralla antes del asalto del [Alliance Duel](/es/events/alliance-duel/) del sábado. Los jugadores más fuertes pueden dejarlos.
 :::
 
 ## Thief Hunt

@@ -11,11 +11,13 @@ Kad vari, iegūsti pēc iespējas vairāk punktu, lai saņemtu balvas.
 
 ## Pa kārtām
 
+Skaitļi zemāk ir aptuveni. Tie ir atkarīgi no tava līmeņa un attīstības.
+
 ### Enhance Raven
 
 - Kārtas sākumā tev jābūt **120 izturībai**, un vienu no bezmaksas **50 izturības** balvām atstāj nesaņemtu, lai to paņemtu kārtas laikā.
 - Nepietiek izturības? Vari nopirkt **50 izturības divreiz dienā**, katru par **150 dimantiem**.
-- Izturība atjaunojas: **1 vienība ik pēc 5 minūtēm**, tas ir ap 48 vienā 4 stundu kārtā. Tērē izturību sākumā un atjaunoto izmanto kārtas beigās, lai sasniegtu atlikušos balvu sliekšņus.
+- Izturība atjaunojas: **1 vienība ik pēc 6 minūtēm**, tas ir ap 40 vienā 4 stundu kārtā. Tērē izturību sākumā un atjaunoto izmanto kārtas beigās, lai sasniegtu atlikušos balvu sliekšņus.
 
 ### Build Territory
 

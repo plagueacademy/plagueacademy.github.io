@@ -14,11 +14,11 @@ Apróságok, amiket minden tag megtehet. Mindegyik az egész szövetségnek seg�
 
 ## A saját városod
 
-- **Ha teheted, vegyél VIP-et gyémántért (10 000).** Gyorsít mindent, és minden nap ingyen nyersanyagot ad.
+- **Ha teheted, tartsd aktívan a VIP-et.** 10 000 gyémánt **30 nap** VIP-et ad (7 nap 3 000-be kerül), így a 30 napos jobban megéri. A VIP szinted örökre megmarad, az aktív VIP pedig bekapcsolja a bónuszait, amelyek a szinttel nőnek. Vedd fel az ingyenes napi VIP csomagot.
 - **Nézz be a Sanctuarydbe 2 óránként**, amikor csak tudsz, hogy összegyűjtsd a Raven Fruitot, a gyorsítókat, az Antitoxint és a Gearstone-t.
-- **Sokáig nem leszel játékban? Küldd ki a csapataidat gyűjteni.** De ne szombaton (az [Alliance Duel](/events/alliance-duel/) 6. napján): a gyűjtő csapatokat megtámadják.
-- **Ne nyisd ki a táskádban lévő nyersanyag-készleteket, ha nincs rájuk szükséged.** Magasabb Sanctuary szinten több nyersanyagot adnak.
+- **Sokáig nem leszel játékban? Küldd ki a csapataidat gyűjteni.** De ne szombaton (az [Alliance Duel](/events/alliance-duel/) 6. napján): a gyűjtő csapatokat megtámadják, és a városi pajzs nem védi őket.
+- **Ne nyisd ki a táskádban lévő Level Supplies csomagokat, amíg nincs rájuk szükséged.** Magasabb Sanctuary szinten többet adnak. A fix mennyiséget mutató tárgyak (például 50K) mindig ugyanannyit adnak.
 
-![Nyersanyag-készletek (zsákok) a táska Resource fülén](@images/alliance/bag-resource-supplies.jpg)
+![Level Supplies (zsákok) a táska Resource fülén](@images/alliance/bag-resource-supplies.jpg)
 
-*A nyersanyag-készletek a zsákok a táskád Resource fülén.*
+*A Level Supplies a zsákok a táskád Resource fülén.*

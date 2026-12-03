@@ -1,11 +1,15 @@
 ---
-title: "Alliance Caravan"
+title: "Karavānas un aplaupīšana"
 description: "Kuras karavānas aplaupīt Kingdom War punktu dēļ."
 sidebar:
   order: 3
 ---
 
-Katru dienu 00:00 pēc servera laika izbrauc karavāna. Citi spēlētāji to var aplaupīt ceļā, un tu vari aplaupīt viņējās. Tev ir **4 aplaupīšanas mēģinājumi** dienā.
+Savas karavānas tu sūti no **Caravan Trade** ekrāna. Citi spēlētāji tās var aplaupīt ceļā, un tu vari aplaupīt viņējās. Tev ir **4 aplaupīšanas mēģinājumi** dienā.
+
+:::note
+**Alliance Caravan**, ko rīko alianse (ar kučieri un pasažieriem), ir atsevišķs notikums, un te tas nav aprakstīts.
+:::
 
 ## Ko aplaupīt
 

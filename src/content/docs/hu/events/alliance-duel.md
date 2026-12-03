@@ -48,21 +48,29 @@ A szövetségünk minden héten kap egy ellenfelet. **Hétfőtől szombatig** mi
 
 ## 5. nap (péntek): felkészülés
 
-**Ma használd:** kiképzési gyorsítók.
+**Ma használd:** kiképzési gyorsítók. Ma az építési és kutatási gyorsítók is pontot adnak, ahogy az épületekből és kutatásból származó Might-növekedés is.
 
 - Koncentrálj a **csapatok előléptetésére**. Ma ez adja a legtöbb pontot. Új csapatot csak akkor képezz, ha már nincs mit előléptetni.
 - Vedd át a csütörtökön félretett Falcon Quests feladatokat.
 
 ## 6. nap (szombat): portyázás
 
-**Ma használd:** UR Caravans, UR Covert Operations.
+**Ma használd:** UR Caravans, UR Covert Operations és mindenféle gyorsító (építési, kutatási, kiképzési, gyógyítási).
 
 - Támadd az **ellenfél szövetség** játékosait. Sokkal több pontot adnak, mint bárki más.
 - **Üss mezőket.** A térképmezőkön lévő csapatok megtámadása nem kerül állóképességbe, és mindig öl csapatot.
 - A reset után fejleszd a felszerelésedet, hogy a felszerelés-eseményben is pontot szerezz. Lásd: [Hősök és felszerelés](/hu/heroes/gear/).
-- **Vedd le a hősöket a falakról, és kapcsolj pajzsot.** Ma az ellenfél szövetség is támad minket.
-- **Ma ne küldd ki a csapataidat gyűjteni.** A térképen lévő csapatokat megtámadják.
+- **Kapcsolj pajzsot, ha végeztél a támadással.** Ma az ellenfél szövetség is támad minket. A támadás War Frenzyt ad, ami leveszi a pajzsodat, és amíg tart, nem kapcsolhatsz újat.
+- **Ma ne küldd ki a csapataidat gyűjteni.** A térképen lévő csapatokat megtámadják, és a pajzs nem védi őket.
 - Tartsd be a [302-es szerverre vonatkozó szabályainkat](/hu/alliance/rules/).
+
+:::caution[Hősök a falakon]
+A falakon lévő hősök védik a városodat a portyázás alatt. Ha gyenge a városod, fontold meg, hogy a portyázás előtt leveszed őket. Az erősebb játékosok rajta hagyhatják őket.
+:::
+
+## Nyisd meg a nagyobb ládákat
+
+Az Alliance Duel kutatási fában kutasd ki a **Super Rewards** és a **Top Rewards** technológiát. Ezek további személyes jutalomládákat nyitnak meg. Nélkülük hiába van elég pontod a felső ládákhoz, nem tudod átvenni őket.
 
 ## Több pont: igazodj a Survival Battle körhöz
 

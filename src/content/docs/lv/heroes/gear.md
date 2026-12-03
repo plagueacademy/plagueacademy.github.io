@@ -23,9 +23,9 @@ DPS 1 ir tavs stiprākais bojājumu varonis.
 Pieskaries ekipējuma priekšmetam, lai to atvērtu. Tam ir divas cilnes:
 
 - **Upgrade:** paaugstina ekipējuma līmeni ar pogu **Enhance**. Vienmēr sāc ar šo.
-- **Promote:** pievieno zvaigzni (★). Atbloķējas, kad ekipējums sasniedz **10. līmeni**. Zvaigžņu mērķi tabulās zemāk ir paaugstināšanas.
+- **Promote:** pievieno zvaigzni (★). Atbloķējas, kad ekipējums sasniedz **10. līmeni** un tavs **Gear Workshop** ir **20. līmenī**. Zvaigžņu mērķi tabulās zemāk ir paaugstināšanas.
 
-Lai paaugstinātu UR ekipējumu, vajag **Gear Blueprint UR** (ruļļa ikona izmaksu rindā). To pārdod tikai **Honor Shop**, tāpēc tērē Honor Shop monētas rasējumiem.
+Lai paaugstinātu UR ekipējumu, vajag **Gear Blueprint UR** (ruļļa ikona izmaksu rindā). Galvenais avots ir **Honor Shop**, tāpēc tērē Honor Shop monētas rasējumiem. Tie gadās arī **Strange Bazaar** un dažos notikumos. 5. zvaigznei vajag **MR** rasējumu.
 
 ![UR ekipējuma Promote cilne, izmaksu rindā redzams Gear Blueprint UR](@images/heroes/gear-promote.jpg)
 
@@ -39,6 +39,7 @@ Lai paaugstinātu UR ekipējumu, vajag **Gear Blueprint UR** (ruļļa ikona izma
 - **Tanki:** vispirms zābaki un bruņas (aizsardzība).
 - Līmeņi līdz 40 ir lēti, tāpēc vispirms vienmērīgi paaugstini 4 galvenās lietas.
 - Zvaigžņu materiālus vispirms tērē **DPS 1 zobenam**. Tanku zobens un cimdi nāk pēdējie.
+- Fāzes zemāk ir ieteicamā secība, nevis vienīgā pareizā. Līmeņu mērķi ir **UR** ekipējumam; SSR ekipējumam līmeņa griesti ir zemāki.
 
 ## 1. fāze: galvenās lietas līdz 40. līmenim
 

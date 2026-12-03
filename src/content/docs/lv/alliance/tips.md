@@ -14,11 +14,11 @@ Sīkumi, ko var darīt katrs dalībnieks. Katrs no tiem palīdz visai aliansei.
 
 ## Tava pilsēta
 
-- **Ja vari, nopērc VIP par dimantiem (10 000).** Tas visu paātrina un katru dienu dod bezmaksas resursus.
+- **Ja vari, turi VIP aktīvu.** 10 000 dimanti dod **30 dienas** VIP (7 dienas maksā 3 000), tāpēc 30 dienas ir izdevīgākas. VIP līmenis paliek uz visiem laikiem, bet aktīvs VIP ieslēdz tā bonusus, kas aug līdz ar līmeni. Saņem bezmaksas ikdienas VIP paku.
 - **Apmeklē savu Sanctuary ik pēc 2 stundām**, kad vari, lai savāktu Raven Fruit, paātrinājumus, Antitoxin un Gearstone.
-- **Būsi ilgi prom? Sūti karaspēku vākt resursus.** Bet ne sestdien ([Alliance Duel](/events/alliance-duel/) 6. dienā): resursus vācošam karaspēkam uzbrūk.
-- **Neatver resursu krājumus somā, ja tie nav vajadzīgi.** Augstākos Sanctuary līmeņos tie dod vairāk resursu.
+- **Būsi ilgi prom? Sūti karaspēku vākt resursus.** Bet ne sestdien ([Alliance Duel](/events/alliance-duel/) 6. dienā): resursus vācošam karaspēkam uzbrūk, un pilsētas vairogs to neaizsargā.
+- **Neatver Level Supplies somā, kamēr tie nav vajadzīgi.** Augstākā Sanctuary līmenī tie dod vairāk. Priekšmeti ar noteiktu daudzumu (piemēram, 50K) vienmēr dod to pašu.
 
-![Resursu krājumi (maisi) somas cilnē Resource](@images/alliance/bag-resource-supplies.jpg)
+![Level Supplies (maisi) somas cilnē Resource](@images/alliance/bag-resource-supplies.jpg)
 
-*Resursu krājumi ir maisi tavas somas cilnē Resource.*
+*Level Supplies ir maisi tavas somas cilnē Resource.*

@@ -14,11 +14,11 @@ Small things every member can do. Each one helps the whole alliance.
 
 ## Your own city
 
-- **Buy VIP with diamonds (10,000) if you can.** It speeds things up and gives you free resources every day.
+- **Keep VIP active if you can.** 10,000 diamonds buys **30 days** of VIP (7 days cost 3,000), so the 30-day option is better value. Your VIP level stays forever; active VIP switches its bonuses on, and they grow with your level. Claim the free daily VIP pack.
 - **Visit your Sanctuary every 2 hours** when you can, to collect Raven Fruit, speedups, Antitoxin and Gearstone.
-- **Going to be away for a long time? Send your troops gathering.** But not on Saturday ([Alliance Duel](/events/alliance-duel/) Day 6): troops out gathering get attacked.
-- **Don't open resource supplies in your Bag unless you need them.** At higher Sanctuary levels they give more resources.
+- **Going to be away for a long time? Send your troops gathering.** But not on Saturday ([Alliance Duel](/events/alliance-duel/) Day 6): troops out gathering get attacked, and a city shield doesn't protect them.
+- **Don't open Level Supplies in your Bag until you need them.** They give more at a higher Sanctuary level. Items with a fixed amount on them (like 50K) always give the same.
 
-![Resource supplies (the sacks) in the Resource tab of the Bag](@images/alliance/bag-resource-supplies.jpg)
+![Level Supplies (the sacks) in the Resource tab of the Bag](@images/alliance/bag-resource-supplies.jpg)
 
-*Resource supplies are the sacks in the Resource tab of your Bag.*
+*Level Supplies are the sacks in the Resource tab of your Bag.*

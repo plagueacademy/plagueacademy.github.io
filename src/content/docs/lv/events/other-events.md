@@ -23,7 +23,7 @@ sidebar:
 - Novieto varoņus uz sienas, lai tie atvairītu viļņus.
 
 :::caution[Pirms Duel 6. dienas]
-Noņem varoņus no sienas pirms [Alliance Duel](/lv/events/alliance-duel/) reida sestdien.
+Ja tava pilsēta ir vāja, apsver iespēju noņemt varoņus no sienas pirms [Alliance Duel](/lv/events/alliance-duel/) reida sestdien. Stiprāki spēlētāji var tos atstāt.
 :::
 
 ## Thief Hunt

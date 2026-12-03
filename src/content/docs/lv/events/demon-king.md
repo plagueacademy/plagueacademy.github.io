@@ -16,6 +16,7 @@ Vienspēlētāja bosi pasaules kartē. Ir **3 dažādi Demon King**: Warrior, Ra
 - **Neņem tankus.** Demon King neatbild ar uzbrukumu, tāpēc tanki neko nedod. Ņem tikai bojājumu (DPS) un atbalsta varoņus.
 - **Uzliec labāko ekipējumu un bruņas 5 varoņiem**, kurus sūti.
 - **Uzbrūc uzreiz pēc cita uzbrukuma**, kamēr vēl darbojas **War Frenzy** efekts.
+- War Frenzy noņem aktīvu vairogu un neļauj ieslēgt jaunu, kamēr tas nav beidzies. Sestdien esi uzmanīgs.
 
 ## Izmanto pareizos varoņus
 

@@ -5,10 +5,10 @@ sidebar:
   order: 1
 ---
 
-A kutatás lassú, ezért számít a sorrend.
+A kutatás lassú, ezért számít a sorrend. Ez irányelv, nem szigorú sorrend.
 
 1. **Development**: kutatási és építési sebesség. Minden mást gyorsabbá tesz, ezért mindig ez az első.
-2. **Alliance Duel**: több pont minden [Duel](/hu/events/alliance-duel/) napon, így hetente több jutalom.
+2. **Alliance Duel**: több pont minden [Duel](/hu/events/alliance-duel/) napon, így hetente több jutalom. A **Super Rewards** és a **Top Rewards** kutatást csináld meg korán: ezek nyitják meg a nagyobb heti ládákat. Ne várd meg, amíg a Development kész.
 3. **Economy**: több nyersanyag.
 4. **Combat** fák: a legvégén.
 

@@ -48,21 +48,29 @@ Every week our alliance is matched against another alliance. From **Monday to Sa
 
 ## Day 5 (Friday): Preparation
 
-**Use today:** training speedups.
+**Use today:** training speedups. Construction and research speedups also score today, and so does Might from buildings and research.
 
 - Focus on **promoting troops**. It gives the most points today. Train new troops only when you have nothing left to promote.
 - Collect the Falcon Quests you saved on Thursday.
 
 ## Day 6 (Saturday): Raid
 
-**Use today:** UR Caravans, UR Covert Operations.
+**Use today:** UR Caravans, UR Covert Operations, and speedups of every kind (construction, research, training, healing).
 
 - Attack players of the **matched alliance**. They give far more points than anyone else.
 - **Hit tiles.** Attacking troops on map tiles costs no stamina and always kills troops.
 - Upgrade your gear after the reset to also score in the gear event. See [Heroes and gear](/heroes/gear/).
-- **Take your heroes off the walls and put up a shield.** The enemy alliance attacks us today too.
-- **Don't send troops gathering today.** Troops out on the map get attacked.
+- **Put up a shield when you're done attacking.** The enemy alliance attacks us today too. Attacking gives you War Frenzy, which removes your shield and stops you from putting up a new one until it wears off.
+- **Don't send troops gathering today.** Troops out on the map get attacked, and a shield doesn't protect them.
 - Follow our [server 302 rules](/alliance/rules/).
+
+:::caution[Heroes on the walls]
+Heroes on your walls defend your city during the raid. If your city is weak, think about taking them off before the raid. Stronger players can leave them on.
+:::
+
+## Unlock the bigger chests
+
+In the Alliance Duel research tree, research **Super Rewards** and **Top Rewards**. They unlock extra personal reward chests. Without them you can have enough points for the higher chests and still not be able to claim them.
 
 ## Score more: match the Survival Battle round
 

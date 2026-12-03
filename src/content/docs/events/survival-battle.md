@@ -11,11 +11,13 @@ When you can, score as many points as possible to collect the rewards.
 
 ## Round by round
 
+The numbers below are a rough guide. They depend on your level and progress.
+
 ### Enhance Raven
 
 - Have **120 stamina** when the round starts, and keep one of the free **50 stamina** claims so you can claim it during the round.
 - Not enough stamina? You can buy **50 stamina twice a day**, for **150 diamonds** each.
-- You get back **1 stamina every 5 minutes**, about 48 over a 4-hour round. Spend your stamina early, then use what has come back to finish the remaining reward checkpoints at the end of the round.
+- You get back **1 stamina every 6 minutes**, about 40 over a 4-hour round. Spend your stamina early, then use what has come back to finish the remaining reward checkpoints at the end of the round.
 
 ### Build Territory
 

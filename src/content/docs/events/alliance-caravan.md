@@ -1,11 +1,15 @@
 ---
-title: "Alliance Caravan"
+title: "Caravans and plundering"
 description: "Which caravans to plunder for Kingdom War points."
 sidebar:
   order: 3
 ---
 
-Every day a caravan sets off at 00:00 server time. Other players can plunder it on the way, and you can plunder theirs. You have **4 plunder attempts** per day.
+You send your own caravans from the **Caravan Trade** screen. Other players can plunder them on the way, and you can plunder theirs. You have **4 plunder attempts** per day.
+
+:::note
+The **Alliance Caravan** that the alliance runs, with a coachman and passengers, is a separate event and isn't covered here.
+:::
 
 ## What to plunder
 

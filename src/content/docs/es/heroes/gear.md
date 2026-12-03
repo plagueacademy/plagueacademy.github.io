@@ -23,9 +23,9 @@ DPS 1 es tu héroe de daño más fuerte.
 Toca una pieza de equipo para abrirla. Tiene dos pestañas:
 
 - **Upgrade:** sube el nivel de la pieza con el botón **Enhance**. Empieza siempre por aquí.
-- **Promote:** añade una estrella (★). Se desbloquea cuando la pieza llega al **nivel 10**. Los objetivos de estrellas de las tablas de abajo son ascensos.
+- **Promote:** añade una estrella (★). Se desbloquea cuando la pieza llega al **nivel 10** y tu **Gear Workshop** está en **nivel 20**. Los objetivos de estrellas de las tablas de abajo son ascensos.
 
-Para ascender equipo UR necesitas un **Gear Blueprint UR** (el icono del pergamino en la línea de coste). Solo se vende en la **Honor Shop**, así que gasta tus monedas de la Honor Shop en planos.
+Para ascender equipo UR necesitas un **Gear Blueprint UR** (el icono del pergamino en la línea de coste). La fuente principal es la **Honor Shop**, así que gasta tus monedas de la Honor Shop en planos. También aparecen en el **Strange Bazaar** y en algunos eventos. La 5.ª estrella necesita un plano **MR**.
 
 ![Pestaña Promote de una pieza UR, con el Gear Blueprint UR en la línea de coste](@images/heroes/gear-promote.jpg)
 
@@ -39,6 +39,7 @@ Para ascender equipo UR necesitas un **Gear Blueprint UR** (el icono del pergami
 - **Tanques:** primero botas y armadura (defensa).
 - Los niveles hasta el 40 son baratos, así que sube primero las 4 piezas principales de forma pareja.
 - Gasta los materiales de estrellas primero en la **espada de DPS 1**. La espada y los guantes de los tanques van al final.
+- Las fases de abajo son un orden recomendado, no el único correcto. Los objetivos de nivel son para equipo **UR**; el equipo SSR tiene un límite de nivel más bajo.
 
 ## Fase 1: piezas principales hasta nivel 40
 

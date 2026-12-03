@@ -1,11 +1,15 @@
 ---
-title: "Alliance Caravan"
+title: "Caravanas y saqueo"
 description: "Qué caravanas saquear para conseguir puntos de Kingdom War."
 sidebar:
   order: 3
 ---
 
-Cada día sale una caravana a las 00:00 hora del servidor. Otros jugadores pueden saquearla por el camino, y tú puedes saquear las suyas. Tienes **4 intentos de saqueo** al día.
+Tus propias caravanas las envías desde la pantalla **Caravan Trade**. Otros jugadores pueden saquearlas por el camino, y tú puedes saquear las suyas. Tienes **4 intentos de saqueo** al día.
+
+:::note
+La **Alliance Caravan** que organiza la alianza, con cochero y pasajeros, es un evento aparte y no se trata aquí.
+:::
 
 ## Qué saquear
 

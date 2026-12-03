@@ -9,7 +9,7 @@ sidebar:
 
 ## Каждый день
 
-- **Грабьте караваны и Covert Operations вражеского сервера.** Выбирайте караваны, которые ещё не грабили. См. [Alliance Caravan](/ru/events/alliance-caravan/).
+- **Грабьте караваны и Covert Operations вражеского сервера.** Выбирайте караваны, которые ещё не грабили. См. [Караваны и грабёж](/ru/events/alliance-caravan/).
 - **Атакуйте Demon King blight 10 раз.** См. [Demon King](/ru/events/demon-king/).
 - **Постарайтесь выиграть [Survival Battle](/ru/events/survival-battle/)**, если можете. Первое место приносит очки KvK.
 

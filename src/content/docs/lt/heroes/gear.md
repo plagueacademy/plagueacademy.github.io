@@ -23,9 +23,9 @@ DPS 1 yra stipriausias jūsų žalos herojus.
 Bakstelėkite ekipuotės daiktą, kad jį atidarytumėte. Jis turi du skirtukus:
 
 - **Upgrade:** pakelia daikto lygį mygtuku **Enhance**. Visada pradėkite nuo čia.
-- **Promote:** prideda žvaigždę (★). Atsirakina, kai daiktas pasiekia **10 lygį**. Žvaigždžių tikslai lentelėse žemiau yra paaukštinimai.
+- **Promote:** prideda žvaigždę (★). Atsirakina, kai daiktas pasiekia **10 lygį**, o jūsų **Gear Workshop** yra **20 lygio**. Žvaigždžių tikslai lentelėse žemiau yra paaukštinimai.
 
-UR ekipuotei paaukštinti reikia **Gear Blueprint UR** (ritinio piktograma kainos eilutėje). Jis parduodamas tik **Honor Shop**, todėl Honor Shop monetas išleiskite brėžiniams.
+UR ekipuotei paaukštinti reikia **Gear Blueprint UR** (ritinio piktograma kainos eilutėje). Pagrindinis šaltinis yra **Honor Shop**, todėl Honor Shop monetas išleiskite brėžiniams. Jų taip pat būna **Strange Bazaar** ir kai kuriuose renginiuose. 5-ajai žvaigždei reikia **MR** brėžinio.
 
 ![UR ekipuotės Promote skirtukas, kainos eilutėje matomas Gear Blueprint UR](@images/heroes/gear-promote.jpg)
 
@@ -39,6 +39,7 @@ UR ekipuotei paaukštinti reikia **Gear Blueprint UR** (ritinio piktograma kaino
 - **Tankai:** pirmiausia batai ir šarvai (gynyba).
 - Lygiai iki 40 yra pigūs, todėl pirmiausia tolygiai pakelkite 4 pagrindinius daiktus.
 - Žvaigždžių medžiagas pirmiausia skirkite **DPS 1 kardui**. Tankų kardas ir pirštinės – paskutiniai.
+- Etapai žemiau yra rekomenduojama tvarka, o ne vienintelė teisinga. Lygių tikslai skirti **UR** ekipuotei; SSR ekipuotės lygio riba žemesnė.
 
 ## 1 etapas: pagrindiniai daiktai iki 40 lygio
 

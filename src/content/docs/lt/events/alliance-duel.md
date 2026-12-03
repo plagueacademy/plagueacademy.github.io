@@ -48,21 +48,29 @@ Kiekvieną savaitę mūsų aljansas gauna varžovą. Nuo **pirmadienio iki šeš
 
 ## 5 diena (penktadienis): pasiruošimas
 
-**Naudokite šiandien:** treniruotės pagreitinimus.
+**Naudokite šiandien:** treniruotės pagreitinimus. Šiandien taškų duoda ir statybos bei tyrimų pagreitinimai, taip pat Might prieaugis iš pastatų ir tyrimų.
 
 - Susitelkite į **karių paaukštinimą**. Šiandien tai duoda daugiausia taškų. Naujus karius treniruokite tik tada, kai nebėra ko paaukštinti.
 - Atsiimkite ketvirtadienį pasilaikytus Falcon Quests.
 
 ## 6 diena (šeštadienis): reidas
 
-**Naudokite šiandien:** UR Caravans, UR Covert Operations.
+**Naudokite šiandien:** UR Caravans, UR Covert Operations ir visų rūšių pagreitinimus (statybos, tyrimų, treniruotės, gydymo).
 
 - Pulkite **varžovų aljanso** žaidėjus. Jie duoda daug daugiau taškų nei bet kas kitas.
 - **Muškite langelius.** Puolant karius žemėlapio langeliuose ištvermė nenaudojama, ir kariai visada žūsta.
 - Po atstatymo tobulinkite ekipuotę, kad gautumėte taškų ir ekipuotės renginyje. Žr. [Herojai ir ekipuotė](/lt/heroes/gear/).
-- **Nuimkite herojus nuo sienų ir įjunkite skydą.** Šiandien varžovų aljansas puola ir mus.
-- **Šiandien nesiųskite karių rinkti išteklių.** Žemėlapyje esančius karius puola.
+- **Įjunkite skydą, kai baigsite pulti.** Šiandien varžovų aljansas puola ir mus. Puolimas duoda War Frenzy, kuris nuima skydą ir neleidžia įjungti naujo, kol nesibaigia.
+- **Šiandien nesiųskite karių rinkti išteklių.** Žemėlapyje esančius karius puola, o skydas jų neapsaugo.
 - Laikykitės mūsų [serverio 302 taisyklių](/lt/alliance/rules/).
+
+:::caution[Herojai ant sienų]
+Herojai ant sienų gina miestą reido metu. Jei jūsų miestas silpnas, apsvarstykite, ar nenuimti jų prieš reidą. Stipresni žaidėjai gali juos palikti.
+:::
+
+## Atrakinkite didesnes skrynias
+
+Alliance Duel tyrimų medyje ištirkite **Super Rewards** ir **Top Rewards**. Jie atrakina papildomas asmenines apdovanojimų skrynias. Be jų galite turėti pakankamai taškų aukštesnėms skrynioms, bet negalėsite jų atsiimti.
 
 ## Daugiau taškų: derinkite su Survival Battle etapu
 

@@ -23,9 +23,9 @@ A DPS 1 a legerősebb sebző hősöd.
 Koppints egy felszerelésre, hogy megnyisd. Két füle van:
 
 - **Upgrade:** az **Enhance** gombbal emeli a felszerelés szintjét. Mindig ezzel kezdd.
-- **Promote:** egy csillagot (★) ad hozzá. Akkor nyílik meg, amikor a felszerelés eléri a **10. szintet**. Az alábbi táblázatok csillagos céljai előléptetések.
+- **Promote:** egy csillagot (★) ad hozzá. Akkor nyílik meg, amikor a felszerelés eléri a **10. szintet**, és a **Gear Workshop** **20. szintű**. Az alábbi táblázatok csillagos céljai előléptetések.
 
-Az UR felszerelés előléptetéséhez **Gear Blueprint UR** kell (a tekercs ikon a költségsorban). Csak a **Honor Shopban** kapható, ezért a Honor Shop érméidet tervrajzokra költsd.
+Az UR felszerelés előléptetéséhez **Gear Blueprint UR** kell (a tekercs ikon a költségsorban). A fő forrás a **Honor Shop**, ezért a Honor Shop érméidet tervrajzokra költsd. A **Strange Bazaarban** és egyes eseményeken is előfordul. Az 5. csillaghoz **MR** tervrajz kell.
 
 ![Egy UR felszerelés Promote füle, a költségsorban a Gear Blueprint UR](@images/heroes/gear-promote.jpg)
 
@@ -39,6 +39,7 @@ Az UR felszerelés előléptetéséhez **Gear Blueprint UR** kell (a tekercs iko
 - **Tankok:** előbb csizma és páncél (védekezés).
 - A 40-es szintig olcsók a szintek, ezért előbb egyenletesen húzd fel a 4 fő darabot.
 - A csillag-alapanyagokat először a **DPS 1 kardjára** költsd. A tankok kardja és kesztyűje jön utoljára.
+- Az alábbi fázisok ajánlott sorrendet mutatnak, nem az egyetlen helyeset. A szintcélok **UR** felszerelésre vonatkoznak; az SSR felszerelés szintkorlátja alacsonyabb.
 
 ## 1. fázis: a fő darabok 40-es szintig
 

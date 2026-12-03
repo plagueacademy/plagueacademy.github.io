@@ -9,7 +9,7 @@ Nuestro reino lucha contra otro reino (KvK). De **domingo a viernes** sumamos pu
 
 ## Cada día
 
-- **Saquea las caravanas y las Covert Operations del servidor enemigo.** Elige caravanas que aún no hayan sido saqueadas. Mira [Alliance Caravan](/es/events/alliance-caravan/).
+- **Saquea las caravanas y las Covert Operations del servidor enemigo.** Elige caravanas que aún no hayan sido saqueadas. Mira [Caravanas y saqueo](/es/events/alliance-caravan/).
 - **Ataca 10 veces al Demon King blight.** Mira [Demon King](/es/events/demon-king/).
 - **Intenta ganar la [Survival Battle](/es/events/survival-battle/)** si puedes. El primer puesto da puntos de KvK.
 

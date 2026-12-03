@@ -5,10 +5,10 @@ sidebar:
   order: 1
 ---
 
-Pētījumi ir lēni, tāpēc secība ir svarīga.
+Pētījumi ir lēni, tāpēc secība ir svarīga. Tas ir ieteikums, nevis stingra secība.
 
 1. **Development**: pētījumu un būvniecības ātrums. Tas paātrina visu pārējo, tāpēc vienmēr pirmais.
-2. **Alliance Duel**: vairāk punktu katrā [Duel](/lv/events/alliance-duel/) dienā, tātad vairāk balvu katru nedēļu.
+2. **Alliance Duel**: vairāk punktu katrā [Duel](/lv/events/alliance-duel/) dienā, tātad vairāk balvu katru nedēļu. Izpēti **Super Rewards** un **Top Rewards** laikus: tie atbloķē lielākās nedēļas lādes. Negaidi, kamēr pabeigsi Development.
 3. **Economy**: vairāk resursu.
 4. **Combat** zari: pēdējie.
 

@@ -23,7 +23,7 @@ sidebar:
 - Put your heroes on the wall so they defend against the waves.
 
 :::caution[Before Duel Day 6]
-Take your heroes off the wall again before the [Alliance Duel](/events/alliance-duel/) raid on Saturday.
+If your city is weak, think about taking your heroes off the wall before the [Alliance Duel](/events/alliance-duel/) raid on Saturday. Stronger players can leave them on.
 :::
 
 ## Thief Hunt

@@ -1,11 +1,15 @@
 ---
-title: "Alliance Caravan"
+title: "Karavanai ir plėšimas"
 description: "Kuriuos karavanus plėšti dėl Kingdom War taškų."
 sidebar:
   order: 3
 ---
 
-Kasdien 00:00 serverio laiku išvyksta karavanas. Kiti žaidėjai gali jį apiplėšti kelyje, o jūs galite plėšti jų karavanus. Per dieną turite **4 plėšimo bandymus**.
+Savo karavanus siunčiate iš **Caravan Trade** ekrano. Kiti žaidėjai gali juos apiplėšti kelyje, o jūs galite plėšti jų karavanus. Per dieną turite **4 plėšimo bandymus**.
+
+:::note
+**Alliance Caravan**, kurį rengia aljansas (su vežiku ir keleiviais), yra atskiras renginys, ir čia jis neaprašytas.
+:::
 
 ## Ką plėšti
 
