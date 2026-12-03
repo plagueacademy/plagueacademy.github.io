@@ -23,7 +23,7 @@ Lielāki bojājumi, augstāka grūtība vai labāka vieta reitingā ne vienmēr 
 30 minūšu alianses notikums: dalībnieki nodara bojājumus **Cheese Thief** kopīgos uzbrukumos.
 
 - **Ziedo Mouse Lures.** Tās palielina bojājumu bonusu līdz 25%.
-- **Vispirms pievienojies uzbrukumiem, ko sāk alianses vadība.** Mūsu serverī R4 un R5 saņem papildu 5% bojājumu bonusu.
+- Der zināt: mūsu serverī R4 un R5 šajā notikumā saņem papildu 5% bojājumu bonusu.
 - **Izmanto savu stiprāko kaujas vienību.** Piedalīšanās daudzos uzbrukumos var izmaksāt daudz karaspēka bez būtiski labākām balvām.
 - **Seko personīgajiem un alianses balvu sliekšņiem.** Kad tie sasniegti, padomā, vai papildu bojājumi ir ārstējamā karaspēka vērti.
 

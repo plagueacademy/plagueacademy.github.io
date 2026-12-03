@@ -23,7 +23,7 @@ More damage, a higher difficulty or a better ranking isn't always worth the extr
 A 30-minute alliance event: members damage the **Cheese Thief** through rallies.
 
 - **Donate Mouse Lures.** They raise the damage bonus, up to 25%.
-- **Join the rallies started by alliance leadership first.** On our server R4 and R5 get an extra 5% damage bonus.
+- Good to know: on our server R4 and R5 get an extra 5% damage bonus in this event.
 - **Use your strongest combat squad.** Joining many rallies can cost a lot of troops without much better rewards.
 - **Watch the personal and alliance reward milestones.** Once you've reached them, think about whether more damage is worth the troops you'll have to heal.
 

@@ -23,7 +23,7 @@ Didesnė žala, aukštesnis sunkumas ar geresnė vieta reitinge ne visada verti 
 30 minučių aljanso renginys: nariai daro žalą **Cheese Thief** per bendrus puolimus.
 
 - **Aukokite Mouse Lures.** Jos padidina žalos priedą iki 25%.
-- **Pirmiausia junkitės prie puolimų, kuriuos pradeda aljanso vadovybė.** Mūsų serveryje R4 ir R5 gauna papildomą 5% žalos priedą.
+- Verta žinoti: mūsų serveryje R4 ir R5 šiame renginyje gauna papildomą 5% žalos priedą.
 - **Naudokite stipriausią kovos būrį.** Dalyvavimas daugelyje puolimų gali kainuoti daug karių be žymiai geresnių apdovanojimų.
 - **Stebėkite asmeninius ir aljanso apdovanojimų slenksčius.** Kai juos pasiekiate, pagalvokite, ar papildoma žala verta karių, kuriuos reikės gydyti.
 

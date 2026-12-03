@@ -23,7 +23,7 @@ Más daño, más dificultad o un mejor puesto en la clasificación no siempre co
 Un evento de alianza de 30 minutos: los miembros hacen daño al **Cheese Thief** con ataques en grupo.
 
 - **Dona Mouse Lures.** Suben la bonificación de daño, hasta un 25%.
-- **Únete primero a los ataques en grupo que lanza la dirección de la alianza.** En nuestro servidor los R4 y R5 reciben un 5% extra de daño.
+- Bueno saber: en nuestro servidor los R4 y R5 reciben un 5% extra de daño en este evento.
 - **Usa tu escuadrón de combate más fuerte.** Unirte a muchos ataques en grupo puede costar muchas tropas sin recompensas mucho mejores.
 - **Vigila los hitos de recompensas personales y de la alianza.** Cuando los alcances, piensa si más daño compensa las tropas que tendrás que curar.
 
