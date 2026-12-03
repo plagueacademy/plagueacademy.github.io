@@ -18,6 +18,17 @@ DPS 1 is your strongest damage hero.
 
 **Heroes from the same faction give a bonus**, so build your squad from one faction where you can. For the [Demon King](/events/demon-king/) leave the tanks out, because the boss doesn't fight back.
 
+## Upgrade and promote
+
+Tap a piece of gear to open it. It has two tabs:
+
+- **Upgrade:** raises the gear's level with the **Enhance** button. Always start here.
+- **Promote:** adds a star (★). It unlocks once the gear reaches **level 10**. The star goals in the tables below are promotions.
+
+To promote UR gear you need a **Gear Blueprint UR** (the scroll icon in the cost line). It's only sold in the **Honor Shop**, so spend your Honor Shop coins on blueprints.
+
+![The Promote tab of a UR gear piece, with the Gear Blueprint UR in the cost line](@images/heroes/gear-promote.jpg)
+
 ## When to upgrade gear
 
 - **Upgrade gear on Saturday, after the server reset.** The gear event then gives you points for every upgrade.

@@ -18,6 +18,17 @@ DPS 1 yra stipriausias jūsų žalos herojus.
 
 **Tos pačios frakcijos herojai duoda priedą**, todėl, jei galite, sudarykite būrį iš vienos frakcijos. Prieš [Demon King](/lt/events/demon-king/) tankų neimkite, nes bosas neatsako smūgiu.
 
+## Tobulinimas ir paaukštinimas
+
+Bakstelėkite ekipuotės daiktą, kad jį atidarytumėte. Jis turi du skirtukus:
+
+- **Upgrade:** pakelia daikto lygį mygtuku **Enhance**. Visada pradėkite nuo čia.
+- **Promote:** prideda žvaigždę (★). Atsirakina, kai daiktas pasiekia **10 lygį**. Žvaigždžių tikslai lentelėse žemiau yra paaukštinimai.
+
+UR ekipuotei paaukštinti reikia **Gear Blueprint UR** (ritinio piktograma kainos eilutėje). Jis parduodamas tik **Honor Shop**, todėl Honor Shop monetas išleiskite brėžiniams.
+
+![UR ekipuotės Promote skirtukas, kainos eilutėje matomas Gear Blueprint UR](@images/heroes/gear-promote.jpg)
+
 ## Kada tobulinti ekipuotę
 
 - **Tobulinkite ekipuotę šeštadienį po serverio atstatymo.** Tada ekipuotės renginys duoda taškų už kiekvieną patobulinimą.

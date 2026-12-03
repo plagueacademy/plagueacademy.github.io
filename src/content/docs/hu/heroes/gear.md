@@ -18,6 +18,17 @@ A DPS 1 a legerősebb sebző hősöd.
 
 **Az azonos frakcióba tartozó hősök bónuszt adnak**, ezért ha lehet, egy frakcióból építsd az osztagot. A [Demon King](/hu/events/demon-king/) ellen hagyd ki a tankokat, mert a boss nem üt vissza.
 
+## Fejlesztés és előléptetés
+
+Koppints egy felszerelésre, hogy megnyisd. Két füle van:
+
+- **Upgrade:** az **Enhance** gombbal emeli a felszerelés szintjét. Mindig ezzel kezdd.
+- **Promote:** egy csillagot (★) ad hozzá. Akkor nyílik meg, amikor a felszerelés eléri a **10. szintet**. Az alábbi táblázatok csillagos céljai előléptetések.
+
+Az UR felszerelés előléptetéséhez **Gear Blueprint UR** kell (a tekercs ikon a költségsorban). Csak a **Honor Shopban** kapható, ezért a Honor Shop érméidet tervrajzokra költsd.
+
+![Egy UR felszerelés Promote füle, a költségsorban a Gear Blueprint UR](@images/heroes/gear-promote.jpg)
+
 ## Mikor fejleszd a felszerelést
 
 - **Szombaton, a szerver reset után fejleszd a felszerelést.** Ekkor a felszerelés-esemény minden fejlesztésért pontot ad.

@@ -18,6 +18,17 @@ DPS 1 ir tavs stiprākais bojājumu varonis.
 
 **Vienas frakcijas varoņi dod bonusu**, tāpēc, ja vari, veido vienību no vienas frakcijas. [Demon King](/lv/events/demon-king/) gadījumā tankus neņem, jo boss neatbild ar uzbrukumu.
 
+## Uzlabošana un paaugstināšana
+
+Pieskaries ekipējuma priekšmetam, lai to atvērtu. Tam ir divas cilnes:
+
+- **Upgrade:** paaugstina ekipējuma līmeni ar pogu **Enhance**. Vienmēr sāc ar šo.
+- **Promote:** pievieno zvaigzni (★). Atbloķējas, kad ekipējums sasniedz **10. līmeni**. Zvaigžņu mērķi tabulās zemāk ir paaugstināšanas.
+
+Lai paaugstinātu UR ekipējumu, vajag **Gear Blueprint UR** (ruļļa ikona izmaksu rindā). To pārdod tikai **Honor Shop**, tāpēc tērē Honor Shop monētas rasējumiem.
+
+![UR ekipējuma Promote cilne, izmaksu rindā redzams Gear Blueprint UR](@images/heroes/gear-promote.jpg)
+
 ## Kad uzlabot ekipējumu
 
 - **Uzlabo ekipējumu sestdien pēc servera atiestatīšanas.** Tad ekipējuma notikums dod punktus par katru uzlabojumu.

@@ -18,6 +18,17 @@ DPS 1 es tu héroe de daño más fuerte.
 
 **Los héroes de la misma facción dan una bonificación**, así que, si puedes, forma tu escuadrón con una sola facción. Contra el [Demon King](/es/events/demon-king/) deja fuera a los tanques, porque el jefe no contraataca.
 
+## Mejorar y ascender
+
+Toca una pieza de equipo para abrirla. Tiene dos pestañas:
+
+- **Upgrade:** sube el nivel de la pieza con el botón **Enhance**. Empieza siempre por aquí.
+- **Promote:** añade una estrella (★). Se desbloquea cuando la pieza llega al **nivel 10**. Los objetivos de estrellas de las tablas de abajo son ascensos.
+
+Para ascender equipo UR necesitas un **Gear Blueprint UR** (el icono del pergamino en la línea de coste). Solo se vende en la **Honor Shop**, así que gasta tus monedas de la Honor Shop en planos.
+
+![Pestaña Promote de una pieza UR, con el Gear Blueprint UR en la línea de coste](@images/heroes/gear-promote.jpg)
+
 ## Cuándo mejorar el equipo
 
 - **Mejora el equipo el sábado, después del reinicio del servidor.** Así el evento de equipo te da puntos por cada mejora.
