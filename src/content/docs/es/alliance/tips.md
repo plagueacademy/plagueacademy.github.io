@@ -15,3 +15,4 @@ Cosas pequeñas que cualquier miembro puede hacer. Cada una ayuda a toda la alia
 ## Tu propia ciudad
 
 - **Compra el VIP con diamantes (10.000) si puedes.** Acelera todo y te da recursos gratis cada día.
+- **Visita tu Sanctuary cada 2 horas** cuando puedas, para recoger Raven Fruit y aceleradores.

@@ -15,3 +15,4 @@ Smulkmenos, kurias gali daryti kiekvienas narys. Kiekviena iš jų padeda visam 
 ## Jūsų miestas
 
 - **Jei galite, nusipirkite VIP už deimantus (10 000).** Jis viską pagreitina ir kasdien duoda nemokamų išteklių.
+- **Užsukite į savo Sanctuary kas 2 valandas**, kai galite, kad surinktumėte Raven Fruit ir pagreitinimus.

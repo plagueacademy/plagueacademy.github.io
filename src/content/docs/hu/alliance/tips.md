@@ -15,3 +15,4 @@ Apróságok, amiket minden tag megtehet. Mindegyik az egész szövetségnek seg�
 ## A saját városod
 
 - **Ha teheted, vegyél VIP-et gyémántért (10 000).** Gyorsít mindent, és minden nap ingyen nyersanyagot ad.
+- **Nézz be a Sanctuarydbe 2 óránként**, amikor csak tudsz, hogy összegyűjtsd a Raven Fruitot és a gyorsítókat.
