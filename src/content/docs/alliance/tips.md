@@ -15,4 +15,9 @@ Small things every member can do. Each one helps the whole alliance.
 ## Your own city
 
 - **Buy VIP with diamonds (10,000) if you can.** It speeds things up and gives you free resources every day.
-- **Visit your Sanctuary every 2 hours** when you can, to collect Raven Fruit and speedups.
+- **Visit your Sanctuary every 2 hours** when you can, to collect Raven Fruit, speedups, Antitoxin and Gearstone.
+- **Don't open resource supplies in your Bag unless you need them.** At higher Sanctuary levels they give more resources.
+
+![Resource supplies (the sacks) in the Resource tab of the Bag](@images/alliance/bag-resource-supplies.jpg)
+
+*Resource supplies are the sacks in the Resource tab of your Bag.*

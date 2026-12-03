@@ -15,4 +15,9 @@ Apróságok, amiket minden tag megtehet. Mindegyik az egész szövetségnek seg�
 ## A saját városod
 
 - **Ha teheted, vegyél VIP-et gyémántért (10 000).** Gyorsít mindent, és minden nap ingyen nyersanyagot ad.
-- **Nézz be a Sanctuarydbe 2 óránként**, amikor csak tudsz, hogy összegyűjtsd a Raven Fruitot és a gyorsítókat.
+- **Nézz be a Sanctuarydbe 2 óránként**, amikor csak tudsz, hogy összegyűjtsd a Raven Fruitot, a gyorsítókat, az Antitoxint és a Gearstone-t.
+- **Ne nyisd ki a táskádban lévő nyersanyag-készleteket, ha nincs rájuk szükséged.** Magasabb Sanctuary szinten több nyersanyagot adnak.
+
+![Nyersanyag-készletek (zsákok) a táska Resource fülén](@images/alliance/bag-resource-supplies.jpg)
+
+*A nyersanyag-készletek a zsákok a táskád Resource fülén.*

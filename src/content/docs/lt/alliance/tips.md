@@ -15,4 +15,9 @@ Smulkmenos, kurias gali daryti kiekvienas narys. Kiekviena iš jų padeda visam 
 ## Jūsų miestas
 
 - **Jei galite, nusipirkite VIP už deimantus (10 000).** Jis viską pagreitina ir kasdien duoda nemokamų išteklių.
-- **Užsukite į savo Sanctuary kas 2 valandas**, kai galite, kad surinktumėte Raven Fruit ir pagreitinimus.
+- **Užsukite į savo Sanctuary kas 2 valandas**, kai galite, kad surinktumėte Raven Fruit, pagreitinimus, Antitoxin ir Gearstone.
+- **Neatidarykite išteklių atsargų krepšyje, jei jų nereikia.** Aukštesniuose Sanctuary lygiuose jos duoda daugiau išteklių.
+
+![Išteklių atsargos (maišai) krepšio skirtuke Resource](@images/alliance/bag-resource-supplies.jpg)
+
+*Išteklių atsargos yra maišai jūsų krepšio skirtuke Resource.*
