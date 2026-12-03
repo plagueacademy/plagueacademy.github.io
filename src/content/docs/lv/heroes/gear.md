@@ -1,22 +1,9 @@
 ---
-title: "Varoņi un ekipējums"
-description: "Kā izkārtot 5 varoņus un kādā secībā uzlabot viņu ekipējumu."
+title: "Ekipējums"
+description: "Kā uzlabot un paaugstināt ekipējumu un kādā secībā."
 sidebar:
-  order: 1
+  order: 2
 ---
-
-## Izkārtojums
-
-Vienībā ir 5 varoņi:
-
-| Pozīcija | Varoņi |
-|---|---|
-| Priekšā | Tanks 1, Tanks 2 |
-| Aizmugurē | DPS 1, DPS 2, Atbalsts |
-
-DPS 1 ir tavs stiprākais bojājumu varonis.
-
-**Vienas frakcijas varoņi dod bonusu**, tāpēc, ja vari, veido vienību no vienas frakcijas. [Demon King](/lv/events/demon-king/) gadījumā tankus neņem, jo boss neatbild ar uzbrukumu.
 
 ## Uzlabošana un paaugstināšana
 

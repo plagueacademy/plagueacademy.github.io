@@ -1,22 +1,9 @@
 ---
-title: "Hősök és felszerelés"
-description: "Hogyan állítsd fel az 5 hősödet, és milyen sorrendben fejleszd a felszerelésüket."
+title: "Felszerelés"
+description: "Hogyan és milyen sorrendben fejleszd és léptesd elő a felszerelést."
 sidebar:
-  order: 1
+  order: 2
 ---
-
-## Felállás
-
-Egy osztagban 5 hős van:
-
-| Pozíció | Hősök |
-|---|---|
-| Elöl | Tank 1, Tank 2 |
-| Hátul | DPS 1, DPS 2, Támogató |
-
-A DPS 1 a legerősebb sebző hősöd.
-
-**Az azonos frakcióba tartozó hősök bónuszt adnak**, ezért ha lehet, egy frakcióból építsd az osztagot. A [Demon King](/hu/events/demon-king/) ellen hagyd ki a tankokat, mert a boss nem üt vissza.
 
 ## Fejlesztés és előléptetés
 

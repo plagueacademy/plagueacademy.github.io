@@ -20,7 +20,8 @@ Never plunder caravans or Covert Operations on server 302, and never scout or at
 
 ## Heroes, buildings and research
 
-- [Heroes and gear](/heroes/gear/) Hero line-up and the order to upgrade gear.
+- [Heroes](/heroes/progression/) Hero line-up, hero shards and building one strong squad.
+- [Gear](/heroes/gear/) How to upgrade and promote gear, and in which order.
 - [Sanctuary](/buildings/sanctuary/) Buildings you need for every Sanctuary level.
 - [Research priority](/research/priority/) Which research to do first.
 - [Ministry titles](/kingdom/ministry-titles/) What each title gives and how to get one.

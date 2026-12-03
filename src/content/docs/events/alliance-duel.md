@@ -59,7 +59,7 @@ Every week our alliance is matched against another alliance. From **Monday to Sa
 
 - Attack players of the **matched alliance**. They give far more points than anyone else.
 - **Hit tiles.** Attacking troops on map tiles costs no stamina and always kills troops.
-- Upgrade your gear after the reset to also score in the gear event. See [Heroes and gear](/heroes/gear/).
+- Upgrade your gear after the reset to also score in the gear event. See [Gear](/heroes/gear/).
 - **Put up a shield when you're done attacking.** The enemy alliance attacks us today too. Attacking gives you War Frenzy, which removes your shield and stops you from putting up a new one until it wears off.
 - **Don't send troops gathering today.** Troops out on the map get attacked, and a shield doesn't protect them.
 - Follow our [server 302 rules](/alliance/rules/).

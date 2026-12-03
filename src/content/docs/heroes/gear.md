@@ -1,22 +1,9 @@
 ---
-title: "Heroes and gear"
-description: "How to line up your 5 heroes and in which order to upgrade their gear."
+title: "Gear"
+description: "How to upgrade and promote gear, and in which order."
 sidebar:
-  order: 1
+  order: 2
 ---
-
-## Line-up
-
-A squad has 5 heroes:
-
-| Position | Heroes |
-|---|---|
-| Front | Tank 1, Tank 2 |
-| Back | DPS 1, DPS 2, Support |
-
-DPS 1 is your strongest damage hero.
-
-**Heroes from the same faction give a bonus**, so build your squad from one faction where you can. For the [Demon King](/events/demon-king/) leave the tanks out, because the boss doesn't fight back.
 
 ## Upgrade and promote
 

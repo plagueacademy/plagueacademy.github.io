@@ -1,22 +1,9 @@
 ---
-title: "Herojai ir ekipuotė"
-description: "Kaip išdėstyti 5 herojus ir kokia tvarka tobulinti jų ekipuotę."
+title: "Ekipuotė"
+description: "Kaip tobulinti ir paaukštinti ekipuotę ir kokia tvarka."
 sidebar:
-  order: 1
+  order: 2
 ---
-
-## Išdėstymas
-
-Būryje yra 5 herojai:
-
-| Pozicija | Herojai |
-|---|---|
-| Priekyje | Tankas 1, Tankas 2 |
-| Gale | DPS 1, DPS 2, Palaikymas |
-
-DPS 1 yra stipriausias jūsų žalos herojus.
-
-**Tos pačios frakcijos herojai duoda priedą**, todėl, jei galite, sudarykite būrį iš vienos frakcijos. Prieš [Demon King](/lt/events/demon-king/) tankų neimkite, nes bosas neatsako smūgiu.
 
 ## Tobulinimas ir paaukštinimas
 

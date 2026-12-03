@@ -59,7 +59,7 @@ A szövetségünk minden héten kap egy ellenfelet. **Hétfőtől szombatig** mi
 
 - Támadd az **ellenfél szövetség** játékosait. Sokkal több pontot adnak, mint bárki más.
 - **Üss mezőket.** A térképmezőkön lévő csapatok megtámadása nem kerül állóképességbe, és mindig öl csapatot.
-- A reset után fejleszd a felszerelésedet, hogy a felszerelés-eseményben is pontot szerezz. Lásd: [Hősök és felszerelés](/hu/heroes/gear/).
+- A reset után fejleszd a felszerelésedet, hogy a felszerelés-eseményben is pontot szerezz. Lásd: [Felszerelés](/hu/heroes/gear/).
 - **Kapcsolj pajzsot, ha végeztél a támadással.** Ma az ellenfél szövetség is támad minket. A támadás War Frenzyt ad, ami leveszi a pajzsodat, és amíg tart, nem kapcsolhatsz újat.
 - **Ma ne küldd ki a csapataidat gyűjteni.** A térképen lévő csapatokat megtámadják, és a pajzs nem védi őket.
 - Tartsd be a [302-es szerverre vonatkozó szabályainkat](/hu/alliance/rules/).

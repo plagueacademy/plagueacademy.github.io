@@ -20,7 +20,8 @@ hero:
 
 ## 영웅, 건물, 연구
 
-- [영웅과 장비](/ko/heroes/gear/) 영웅 배치와 장비 강화 순서.
+- [영웅](/ko/heroes/progression/) 영웅 배치, 영웅 조각, 강한 부대 하나 만들기.
+- [장비](/ko/heroes/gear/) 장비 강화와 승급 방법과 순서.
 - [Sanctuary](/ko/buildings/sanctuary/) Sanctuary 레벨마다 필요한 건물.
 - [연구 우선순위](/ko/research/priority/) 먼저 연구할 것.
 - [장관 칭호](/ko/kingdom/ministry-titles/) 칭호별 효과와 받는 방법.

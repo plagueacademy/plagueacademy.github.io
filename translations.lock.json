@@ -2,121 +2,129 @@
   "alliance/help-and-speedups.md": {
     "ru": "b433f9465cdb8cd4",
     "lv": "b433f9465cdb8cd4",
+    "lt": "b433f9465cdb8cd4",
     "hu": "b433f9465cdb8cd4",
     "es": "b433f9465cdb8cd4",
-    "ko": "b433f9465cdb8cd4",
-    "lt": "b433f9465cdb8cd4"
+    "ko": "b433f9465cdb8cd4"
   },
   "alliance/rules.md": {
     "ru": "826b0a5177ef8a63",
     "lv": "826b0a5177ef8a63",
+    "lt": "826b0a5177ef8a63",
     "hu": "826b0a5177ef8a63",
     "es": "826b0a5177ef8a63",
-    "ko": "826b0a5177ef8a63",
-    "lt": "826b0a5177ef8a63"
+    "ko": "826b0a5177ef8a63"
   },
   "alliance/tips.md": {
     "ru": "f33a6c3c843e3058",
     "lv": "f33a6c3c843e3058",
+    "lt": "f33a6c3c843e3058",
     "hu": "f33a6c3c843e3058",
     "es": "f33a6c3c843e3058",
-    "ko": "f33a6c3c843e3058",
-    "lt": "f33a6c3c843e3058"
+    "ko": "f33a6c3c843e3058"
   },
   "buildings/sanctuary.md": {
     "ru": "3cc61529e159f049",
     "lv": "3cc61529e159f049",
+    "lt": "3cc61529e159f049",
     "hu": "3cc61529e159f049",
     "es": "3cc61529e159f049",
-    "ko": "3cc61529e159f049",
-    "lt": "3cc61529e159f049"
+    "ko": "3cc61529e159f049"
   },
   "events/alliance-caravan.md": {
     "ru": "cf57504c2fa574d1",
     "lv": "cf57504c2fa574d1",
+    "lt": "cf57504c2fa574d1",
     "hu": "cf57504c2fa574d1",
     "es": "cf57504c2fa574d1",
-    "ko": "cf57504c2fa574d1",
-    "lt": "cf57504c2fa574d1"
+    "ko": "cf57504c2fa574d1"
   },
   "events/alliance-duel.md": {
-    "ru": "1159d5f1f329036a",
-    "lv": "1159d5f1f329036a",
-    "hu": "1159d5f1f329036a",
-    "es": "1159d5f1f329036a",
-    "ko": "1159d5f1f329036a",
-    "lt": "1159d5f1f329036a"
+    "ru": "60f7597a7b5bfbd6",
+    "lv": "60f7597a7b5bfbd6",
+    "lt": "60f7597a7b5bfbd6",
+    "hu": "60f7597a7b5bfbd6",
+    "es": "60f7597a7b5bfbd6",
+    "ko": "60f7597a7b5bfbd6"
   },
   "events/demon-king.md": {
     "ru": "bbc96b7ce9f1e9e8",
     "lv": "bbc96b7ce9f1e9e8",
+    "lt": "bbc96b7ce9f1e9e8",
     "hu": "bbc96b7ce9f1e9e8",
     "es": "bbc96b7ce9f1e9e8",
-    "ko": "bbc96b7ce9f1e9e8",
-    "lt": "bbc96b7ce9f1e9e8"
+    "ko": "bbc96b7ce9f1e9e8"
   },
   "events/kingdom-war.md": {
     "ru": "7d2fdfe111cd882f",
     "lv": "7d2fdfe111cd882f",
+    "lt": "7d2fdfe111cd882f",
     "hu": "7d2fdfe111cd882f",
     "es": "7d2fdfe111cd882f",
-    "ko": "7d2fdfe111cd882f",
-    "lt": "7d2fdfe111cd882f"
+    "ko": "7d2fdfe111cd882f"
   },
   "events/other-events.md": {
     "ru": "665adbcbc41a0f1b",
     "lv": "665adbcbc41a0f1b",
+    "lt": "665adbcbc41a0f1b",
     "hu": "665adbcbc41a0f1b",
     "es": "665adbcbc41a0f1b",
-    "ko": "665adbcbc41a0f1b",
-    "lt": "665adbcbc41a0f1b"
+    "ko": "665adbcbc41a0f1b"
   },
   "events/royal-city-scramble.md": {
     "ru": "0427dadef2466f41",
     "lv": "0427dadef2466f41",
+    "lt": "0427dadef2466f41",
     "hu": "0427dadef2466f41",
     "es": "0427dadef2466f41",
-    "ko": "0427dadef2466f41",
-    "lt": "0427dadef2466f41"
+    "ko": "0427dadef2466f41"
   },
   "events/survival-battle.md": {
     "ru": "877f14c21ca932f2",
     "lv": "877f14c21ca932f2",
+    "lt": "877f14c21ca932f2",
     "hu": "877f14c21ca932f2",
     "es": "877f14c21ca932f2",
-    "ko": "877f14c21ca932f2",
-    "lt": "877f14c21ca932f2"
+    "ko": "877f14c21ca932f2"
   },
   "heroes/gear.md": {
-    "ru": "2a2b7912faa2d2e2",
-    "lv": "2a2b7912faa2d2e2",
-    "hu": "2a2b7912faa2d2e2",
-    "es": "2a2b7912faa2d2e2",
-    "ko": "2a2b7912faa2d2e2",
-    "lt": "2a2b7912faa2d2e2"
+    "ru": "e2a9cabdfa37e8bd",
+    "lv": "e2a9cabdfa37e8bd",
+    "lt": "e2a9cabdfa37e8bd",
+    "hu": "e2a9cabdfa37e8bd",
+    "es": "e2a9cabdfa37e8bd",
+    "ko": "e2a9cabdfa37e8bd"
+  },
+  "heroes/progression.md": {
+    "ru": "11899493f6228254",
+    "lv": "11899493f6228254",
+    "lt": "11899493f6228254",
+    "hu": "11899493f6228254",
+    "es": "11899493f6228254",
+    "ko": "11899493f6228254"
   },
   "index.md": {
-    "ru": "0b6406b0520675d5",
-    "lv": "0b6406b0520675d5",
-    "hu": "0b6406b0520675d5",
-    "es": "0b6406b0520675d5",
-    "ko": "0b6406b0520675d5",
-    "lt": "0b6406b0520675d5"
+    "ru": "4124feaf2bce77fa",
+    "lv": "4124feaf2bce77fa",
+    "lt": "4124feaf2bce77fa",
+    "hu": "4124feaf2bce77fa",
+    "es": "4124feaf2bce77fa",
+    "ko": "4124feaf2bce77fa"
   },
   "kingdom/ministry-titles.md": {
     "ru": "c4f4a88857ad64c2",
     "lv": "c4f4a88857ad64c2",
+    "lt": "c4f4a88857ad64c2",
     "hu": "c4f4a88857ad64c2",
     "es": "c4f4a88857ad64c2",
-    "ko": "c4f4a88857ad64c2",
-    "lt": "c4f4a88857ad64c2"
+    "ko": "c4f4a88857ad64c2"
   },
   "research/priority.md": {
     "ru": "d40aad79cbe2bf8a",
     "lv": "d40aad79cbe2bf8a",
+    "lt": "d40aad79cbe2bf8a",
     "hu": "d40aad79cbe2bf8a",
     "es": "d40aad79cbe2bf8a",
-    "ko": "d40aad79cbe2bf8a",
-    "lt": "d40aad79cbe2bf8a"
+    "ko": "d40aad79cbe2bf8a"
   }
 }

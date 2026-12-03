@@ -59,7 +59,7 @@ Cada semana nuestra alianza se enfrenta a otra alianza. De **lunes a sábado** c
 
 - Ataca a los jugadores de la **alianza rival**. Dan muchos más puntos que cualquier otro.
 - **Golpea casillas.** Atacar tropas en las casillas del mapa no gasta energía y siempre mata tropas.
-- Mejora tu equipo después del reinicio para puntuar también en el evento de equipo. Mira [Héroes y equipo](/es/heroes/gear/).
+- Mejora tu equipo después del reinicio para puntuar también en el evento de equipo. Mira [Equipo](/es/heroes/gear/).
 - **Pon un escudo cuando termines de atacar.** La alianza rival también nos ataca hoy. Atacar te da War Frenzy, que quita tu escudo y no te deja poner otro hasta que se acaba.
 - **Hoy no envíes tropas a recolectar.** Atacan a las tropas que están en el mapa, y el escudo no las protege.
 - Respeta nuestras [reglas del servidor 302](/es/alliance/rules/).

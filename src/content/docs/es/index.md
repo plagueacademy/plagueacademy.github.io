@@ -20,7 +20,8 @@ Nunca saquees caravanas ni Covert Operations del servidor 302, y nunca espíes n
 
 ## Héroes, edificios e investigación
 
-- [Héroes y equipo](/es/heroes/gear/) Formación de héroes y el orden para mejorar el equipo.
+- [Héroes](/es/heroes/progression/) Formación de héroes, fragmentos de héroe y un escuadrón fuerte.
+- [Equipo](/es/heroes/gear/) Cómo mejorar y ascender el equipo, y en qué orden.
 - [Sanctuary](/es/buildings/sanctuary/) Edificios necesarios para cada nivel de Sanctuary.
 - [Prioridad de investigación](/es/research/priority/) Qué investigar primero.
 - [Títulos de ministro](/es/kingdom/ministry-titles/) Qué da cada título y cómo conseguirlo.

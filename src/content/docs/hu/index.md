@@ -20,7 +20,8 @@ Soha ne fossz ki karavánokat és Covert Operations küldetéseket a 302-es szer
 
 ## Hősök, épületek és kutatás
 
-- [Hősök és felszerelés](/hu/heroes/gear/) A hősök felállása és a felszerelés fejlesztési sorrendje.
+- [Hősök](/hu/heroes/progression/) A hősök felállása, hősszilánkok és egy erős osztag.
+- [Felszerelés](/hu/heroes/gear/) Hogyan és milyen sorrendben fejleszd a felszerelést.
 - [Sanctuary](/hu/buildings/sanctuary/) Milyen épületek kellenek az egyes Sanctuary szintekhez.
 - [Kutatási sorrend](/hu/research/priority/) Mit kutass először.
 - [Miniszteri címek](/hu/kingdom/ministry-titles/) Mit ad az egyes cím, és hogyan kaphatod meg.

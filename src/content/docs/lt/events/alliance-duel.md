@@ -59,7 +59,7 @@ Kiekvieną savaitę mūsų aljansas gauna varžovą. Nuo **pirmadienio iki šeš
 
 - Pulkite **varžovų aljanso** žaidėjus. Jie duoda daug daugiau taškų nei bet kas kitas.
 - **Muškite langelius.** Puolant karius žemėlapio langeliuose ištvermė nenaudojama, ir kariai visada žūsta.
-- Po atstatymo tobulinkite ekipuotę, kad gautumėte taškų ir ekipuotės renginyje. Žr. [Herojai ir ekipuotė](/lt/heroes/gear/).
+- Po atstatymo tobulinkite ekipuotę, kad gautumėte taškų ir ekipuotės renginyje. Žr. [Ekipuotė](/lt/heroes/gear/).
 - **Įjunkite skydą, kai baigsite pulti.** Šiandien varžovų aljansas puola ir mus. Puolimas duoda War Frenzy, kuris nuima skydą ir neleidžia įjungti naujo, kol nesibaigia.
 - **Šiandien nesiųskite karių rinkti išteklių.** Žemėlapyje esančius karius puola, o skydas jų neapsaugo.
 - Laikykitės mūsų [serverio 302 taisyklių](/lt/alliance/rules/).

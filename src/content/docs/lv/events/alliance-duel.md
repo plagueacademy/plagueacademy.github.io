@@ -59,7 +59,7 @@ Katru nedēļu mūsu aliansei piešķir pretinieci. No **pirmdienas līdz sestdi
 
 - Uzbrūc **pretinieku alianses** spēlētājiem. Viņi dod daudz vairāk punktu nekā jebkurš cits.
 - **Sit lauciņus.** Uzbrukums karaspēkam kartes lauciņos netērē izturību un vienmēr nogalina karaspēku.
-- Uzlabo ekipējumu pēc atiestatīšanas, lai iegūtu punktus arī ekipējuma notikumā. Skat. [Varoņi un ekipējums](/lv/heroes/gear/).
+- Uzlabo ekipējumu pēc atiestatīšanas, lai iegūtu punktus arī ekipējuma notikumā. Skat. [Ekipējums](/lv/heroes/gear/).
 - **Ieslēdz vairogu, kad esi beidzis uzbrukt.** Pretinieku alianse šodien arī uzbrūk mums. Uzbrukums dod War Frenzy, kas noņem vairogu un neļauj ieslēgt jaunu, kamēr tas nav beidzies.
 - **Šodien nesūti karaspēku vākt resursus.** Karaspēkam kartē uzbrūk, un vairogs to neaizsargā.
 - Ievēro mūsu [servera 302 noteikumus](/lv/alliance/rules/).

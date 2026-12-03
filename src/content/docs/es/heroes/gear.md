@@ -1,22 +1,9 @@
 ---
-title: "Héroes y equipo"
-description: "Cómo colocar a tus 5 héroes y en qué orden mejorar su equipo."
+title: "Equipo"
+description: "Cómo mejorar y ascender el equipo, y en qué orden."
 sidebar:
-  order: 1
+  order: 2
 ---
-
-## Formación
-
-Un escuadrón tiene 5 héroes:
-
-| Posición | Héroes |
-|---|---|
-| Delante | Tanque 1, Tanque 2 |
-| Detrás | DPS 1, DPS 2, Apoyo |
-
-DPS 1 es tu héroe de daño más fuerte.
-
-**Los héroes de la misma facción dan una bonificación**, así que, si puedes, forma tu escuadrón con una sola facción. Contra el [Demon King](/es/events/demon-king/) deja fuera a los tanques, porque el jefe no contraataca.
 
 ## Mejorar y ascender
 

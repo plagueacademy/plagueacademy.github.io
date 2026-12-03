@@ -20,7 +20,8 @@ Niekada neplėškite karavanų ir Covert Operations serveryje 302 ir niekada ne�
 
 ## Herojai, pastatai ir tyrimai
 
-- [Herojai ir ekipuotė](/lt/heroes/gear/) Herojų išdėstymas ir ekipuotės tobulinimo tvarka.
+- [Herojai](/lt/heroes/progression/) Herojų išdėstymas, herojų šukės ir vienas stiprus būrys.
+- [Ekipuotė](/lt/heroes/gear/) Kaip tobulinti ir paaukštinti ekipuotę ir kokia tvarka.
 - [Sanctuary](/lt/buildings/sanctuary/) Kokių pastatų reikia kiekvienam Sanctuary lygiui.
 - [Tyrimų prioritetas](/lt/research/priority/) Ką tyrinėti pirmiausia.
 - [Ministrų titulai](/lt/kingdom/ministry-titles/) Ką duoda kiekvienas titulas ir kaip jį gauti.

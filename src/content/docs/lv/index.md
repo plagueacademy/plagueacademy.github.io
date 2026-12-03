@@ -20,7 +20,8 @@ Nekad neaplaupiet karavānas un Covert Operations serverī 302 un nekad neizlūk
 
 ## Varoņi, ēkas un pētījumi
 
-- [Varoņi un ekipējums](/lv/heroes/gear/) Varoņu izkārtojums un ekipējuma uzlabošanas secība.
+- [Varoņi](/lv/heroes/progression/) Varoņu izkārtojums, varoņu lauskas un viena stipra vienība.
+- [Ekipējums](/lv/heroes/gear/) Kā uzlabot un paaugstināt ekipējumu un kādā secībā.
 - [Sanctuary](/lv/buildings/sanctuary/) Kādas ēkas vajag katram Sanctuary līmenim.
 - [Pētījumu prioritāte](/lv/research/priority/) Ko pētīt vispirms.
 - [Ministru tituli](/lv/kingdom/ministry-titles/) Ko dod katrs tituls un kā to iegūt.
