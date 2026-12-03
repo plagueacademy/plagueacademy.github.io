@@ -17,6 +17,7 @@ Didesnė žala, aukštesnis sunkumas ar geresnė vieta reitinge ne visada verti 
 ## Watchtower
 
 - Uždėkite geriausią ekipuotę ir šarvus herojams, kuriuos šiuo metu naudojate (warriors, rangers, warlocks).
+- **Pridėkite savo būriui Epigraph plan.** Net jei planas skirtas ne šiam būriui, jis vis tiek padeda laimėti kovas.
 
 ## Cheese Trap
 

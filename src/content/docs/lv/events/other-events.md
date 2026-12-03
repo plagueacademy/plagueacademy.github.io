@@ -17,6 +17,7 @@ Lielāki bojājumi, augstāka grūtība vai labāka vieta reitingā ne vienmēr 
 ## Watchtower
 
 - Uzliec labāko ekipējumu un bruņas varoņiem, kurus pašlaik izmanto (warriors, rangers, warlocks).
+- **Pievieno savam karaspēkam Epigraph plan.** Pat ja plāns nav domāts šim karaspēkam, tas tik un tā palīdz uzvarēt kaujās.
 
 ## Cheese Trap
 

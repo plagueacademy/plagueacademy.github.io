@@ -17,6 +17,7 @@ sidebar:
 ## Watchtower
 
 - 지금 쓰고 있는 영웅(warriors, rangers, warlocks)에게 가장 좋은 장비와 방어구를 장착하세요.
+- **부대에 Epigraph plan을 장착하세요.** 그 부대용 계획이 아니더라도 전투에서 이기는 데 도움이 됩니다.
 
 ## Cheese Trap
 

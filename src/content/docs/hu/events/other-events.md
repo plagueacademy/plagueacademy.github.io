@@ -17,6 +17,7 @@ Több sebzés, nehezebb fokozat vagy jobb helyezés nem mindig éri meg a többl
 ## Watchtower
 
 - A legjobb felszerelést és páncélt add azokra a hősökre, akiket éppen használsz (warriors, rangers, warlocks).
+- **Adj Epigraph plant a csapatodhoz.** Akkor is segít megnyerni a csatákat, ha a terv nem ahhoz a csapathoz készült.
 
 ## Cheese Trap
 

@@ -17,6 +17,7 @@ Más daño, más dificultad o un mejor puesto en la clasificación no siempre co
 ## Watchtower
 
 - Pon tu mejor equipo y armadura en los héroes que usas ahora (warriors, rangers, warlocks).
+- **Añade un Epigraph plan a tu tropa.** Aunque el plan no sea para esa tropa, igualmente ayuda a ganar batallas.
 
 ## Cheese Trap
 

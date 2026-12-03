@@ -17,6 +17,7 @@ More damage, a higher difficulty or a better ranking isn't always worth the extr
 ## Watchtower
 
 - Put your best gear and armor on the heroes you're currently using (warriors, rangers, warlocks).
+- **Add an Epigraph plan to your troop.** Even if the plan isn't meant for that troop, it still helps you win battles.
 
 ## Cheese Trap
 
