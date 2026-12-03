@@ -5,6 +5,10 @@ sidebar:
   order: 20
 ---
 
+:::tip[Maximize rewards, not spending]
+More damage, a higher difficulty or a better ranking isn't always worth the extra cost. Before you spend resources, speedups or soldiers, check whether the next reward milestone is worth it. Sometimes stopping early is the most efficient choice.
+:::
+
 ## Apex Arena
 
 - **Like the top 3 players on each tab** of the ranking. Every like gives you diamonds.
@@ -16,7 +20,14 @@ sidebar:
 
 ## Cheese Trap
 
-- Take part until the alliance reaches the goal. After that there's no point in continuing.
+A 30-minute alliance event: members damage the **Cheese Thief** through rallies.
+
+- **Donate Mouse Lures.** They raise the damage bonus, up to 25%.
+- **Join the rallies started by alliance leadership first.** On our server R4 officers get an extra 5% damage bonus.
+- **Use your strongest combat squad.** Joining many rallies can cost a lot of troops without much better rewards.
+- **Watch the personal and alliance reward milestones.** Once you've reached them, think about whether more damage is worth the troops you'll have to heal.
+
+Using only your strongest squad is perfectly fine. Don't wear out your army for a small extra reward.
 
 ## Undead Siege
 
@@ -34,7 +45,14 @@ If your city is weak, think about taking your heroes off the wall before the [Al
 
 ## Pandemic Experience
 
-- Win the fights you can win on your own. Rally the others together with the alliance.
+Personal **Hell Nurse** challenges plus **Alliance Boss** challenges. Your personal progress helps unlock stronger bosses for the whole alliance.
+
+- **Pick a difficulty you can finish comfortably.** Bigger rewards aren't always worth the extra troop losses.
+- Attack on your own while that works, and ask for rallies when you need them.
+- Help other members finish their challenges, even after you've finished yours.
+- Join the Alliance Boss rallies, but keep an eye on how many troops you have left.
+
+Never wear out your army just to beat a higher difficulty. Keep enough soldiers for other events.
 
 ## Crystal Cluster Valley
 
