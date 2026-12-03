@@ -23,7 +23,7 @@ Több sebzés, nehezebb fokozat vagy jobb helyezés nem mindig éri meg a többl
 30 perces szövetségi esemény: a tagok csapattámadásokkal sebzik a **Cheese Thiefet**.
 
 - **Adományozz Mouse Lure-okat.** Ezek növelik a sebzésbónuszt, legfeljebb 25%-ig.
-- **Elsőként a szövetségi vezetés által indított csapattámadásokhoz csatlakozz.** A szerverünkön az R4 tisztek további 5% sebzésbónuszt kapnak.
+- **Elsőként a szövetségi vezetés által indított csapattámadásokhoz csatlakozz.** A szerverünkön az R4 és R5 tagok további 5% sebzésbónuszt kapnak.
 - **A legerősebb harci osztagodat használd.** Ha sok csapattámadáshoz csatlakozol, sok katonát veszíthetsz anélkül, hogy arányosan jobb jutalmat kapnál.
 - **Figyeld a személyes és a szövetségi jutalom-mérföldköveket.** Ha elérted őket, gondold át, megéri-e a több sebzés a meggyógyítandó csapatokat.
 
