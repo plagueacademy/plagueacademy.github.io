@@ -4,7 +4,7 @@ description: "Szövetségünk szabályai, eseményútmutatók és tippek a Last 
 tableOfContents: false
 hero:
   title: "Szövetségi kézikönyv"
-  tagline: "A szabályaink, mit kell csinálni az egyes eseményeken, és mit érdemes legközelebb építeni és kutatni. A nyelvet az oldal tetején válthatod."
+  tagline: "Szövetségünk tagjainak a 302-es szerveren: a szabályaink, valamint gyakorlati tippek eseményekhez, hősökhöz és fejlődéshez. A nyelvet az oldal tetején válthatod."
 ---
 
 :::danger[302-es szerver]
@@ -25,3 +25,11 @@ Soha ne fossz ki karavánokat és Covert Operations küldetéseket a 302-es szer
 - [Sanctuary](/hu/buildings/sanctuary/) Milyen épületek kellenek az egyes Sanctuary szintekhez.
 - [Kutatási sorrend](/hu/research/priority/) Mit kutass először.
 - [Miniszteri címek](/hu/kingdom/ministry-titles/) Mit ad az egyes cím, és hogyan kaphatod meg.
+
+## Erről a kézikönyvről
+
+**Kinek szól:** szövetségünk minden tagjának, a teljesen új játékosoktól a tapasztaltakig.
+
+**Mire való:** a szabályaink és az összegyűjtött tippek egy helyen és a saját nyelveden, hogy mindenki ugyanazok szerint a szabályok szerint játsszon, és többet hozzon ki minden eseményből.
+
+**Szabályok és tippek:** a szabályok mindenkire vonatkoznak. A tippek ajánlások. Ha a játékban valami másképp néz ki, mint itt, a játéknak van igaza; szólj egy R4-nek vagy R5-nek, hogy javíthassuk.

@@ -4,7 +4,7 @@ description: "Reglas, guías de eventos y consejos para nuestra alianza en Last 
 tableOfContents: false
 hero:
   title: "Manual de la alianza"
-  tagline: "Nuestras reglas, qué hacer en cada evento y qué construir e investigar después. Cambia el idioma arriba de la página."
+  tagline: "Para los miembros de nuestra alianza en el servidor 302: nuestras reglas y consejos prácticos sobre eventos, héroes y progreso. Cambia el idioma arriba de la página."
 ---
 
 :::danger[Servidor 302]
@@ -25,3 +25,11 @@ Nunca saquees caravanas ni Covert Operations del servidor 302, y nunca espíes n
 - [Sanctuary](/es/buildings/sanctuary/) Edificios necesarios para cada nivel de Sanctuary.
 - [Prioridad de investigación](/es/research/priority/) Qué investigar primero.
 - [Títulos de ministro](/es/kingdom/ministry-titles/) Qué da cada título y cómo conseguirlo.
+
+## Sobre este manual
+
+**Para quién es:** para todos los miembros de nuestra alianza, desde jugadores recién llegados hasta veteranos.
+
+**Para qué sirve:** nuestras reglas y los consejos que hemos aprendido, en un solo lugar y en tu idioma, para que todos juguemos con las mismas reglas y saquemos más de cada evento.
+
+**Reglas y consejos:** las reglas son para todos. Los consejos son recomendaciones. Si algo en el juego se ve distinto de lo que pone aquí, el juego tiene razón; avisa a un R4 o R5 para que lo corrijamos.

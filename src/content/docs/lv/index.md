@@ -4,7 +4,7 @@ description: "Mūsu alianses noteikumi, notikumu ceļveži un padomi spēlei Las
 tableOfContents: false
 hero:
   title: "Alianses rokasgrāmata"
-  tagline: "Mūsu noteikumi, kas jādara katrā notikumā un ko būvēt un pētīt tālāk. Valodu var mainīt lapas augšā."
+  tagline: "Mūsu alianses dalībniekiem serverī 302: mūsu noteikumi un praktiski padomi par notikumiem, varoņiem un attīstību. Valodu var mainīt lapas augšā."
 ---
 
 :::danger[Serveris 302]
@@ -25,3 +25,11 @@ Nekad neaplaupiet karavānas un Covert Operations serverī 302 un nekad neizlūk
 - [Sanctuary](/lv/buildings/sanctuary/) Kādas ēkas vajag katram Sanctuary līmenim.
 - [Pētījumu prioritāte](/lv/research/priority/) Ko pētīt vispirms.
 - [Ministru tituli](/lv/kingdom/ministry-titles/) Ko dod katrs tituls un kā to iegūt.
+
+## Par šo rokasgrāmatu
+
+**Kam tā domāta:** katram mūsu alianses dalībniekam, no pilnīgi jauniem spēlētājiem līdz pieredzējušiem.
+
+**Kāpēc tā ir:** mūsu noteikumi un uzkrātie padomi vienuviet un tavā valodā, lai visi spēlētu pēc vieniem noteikumiem un iegūtu vairāk no katra notikuma.
+
+**Noteikumi un padomi:** noteikumi attiecas uz visiem. Padomi ir ieteikumi. Ja spēlē kaut kas izskatās citādi nekā šeit, taisnība ir spēlei; pasaki R4 vai R5, lai mēs to izlabotu.
