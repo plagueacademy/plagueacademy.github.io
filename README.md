@@ -5,16 +5,32 @@ Built with [Astro Starlight](https://starlight.astro.build), hosted on GitHub Pa
 
 ## Adding or changing a tip
 
-1. Write it in English as a Markdown file in `src/content/docs/guides/`, e.g. `heroes.md`:
+1. Write it in English as a Markdown file in the folder of its menu section:
+
+   | Folder in `src/content/docs/` | Menu section |
+   |---|---|
+   | `alliance/` | Alliance |
+   | `events/` | Events |
+   | `heroes/` | Heroes |
+   | `buildings/` | Buildings |
+   | `research/` | Research |
+   | `kingdom/` | Kingdom |
+
+   For example `src/content/docs/events/apex-arena.md`:
 
    ```md
    ---
-   title: Best hero lineups
-   description: Which heroes to put together.
+   title: "Apex Arena"
+   description: "Tips for the weekly arena."
+   sidebar:
+     order: 7
    ---
 
    Your tip here…
    ```
+
+   Put titles and descriptions in quotes. `order` sets the position in the menu.
+   To add a whole new menu section, add a `group(...)` line in `astro.config.mjs`.
 
 2. Preview it: `npm run dev` → http://localhost:4321
 3. Translate it (see below), then commit and push. The site updates itself a minute later.
@@ -75,6 +91,6 @@ Translation never runs on GitHub, only on your machine.
 
 ## Adding a language
 
-1. Add it to `locales` in `astro.config.mjs` (and the sidebar `translations`).
+1. Add it to `locales` in `astro.config.mjs`, and to each `group(...)` line's translations.
 2. Add it to `LANGS` in `scripts/translate.mjs`.
-3. Add a column for it in `glossary.json`, then run `npm run translate`.
+3. Add it to every term in `glossary.json`, then run `npm run translate`.
