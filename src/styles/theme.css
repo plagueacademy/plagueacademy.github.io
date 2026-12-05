@@ -416,3 +416,29 @@ mobile-starlight-toc nav {
 		transition: none !important;
 	}
 }
+
+/* ---------- Heading anchor links ---------- */
+/* Homepage headings are small labels: size the wrapper to match so the icon's gap fits */
+[data-has-hero] .sl-markdown-content .sl-heading-wrapper.level-h2 {
+	font-size: 0.75rem;
+}
+.sl-markdown-content .sl-anchor-link {
+	color: var(--chalk-faint);
+}
+/* "Link copied" label, set by the copy script in astro.config.mjs */
+.sl-markdown-content .sl-anchor-link[data-copied]::before {
+	content: attr(data-copied);
+	position: absolute;
+	inset-inline-end: 0;
+	bottom: calc(100% + 0.35rem);
+	padding: 0.2rem 0.45rem;
+	font-family: var(--font-label);
+	font-size: 0.6875rem;
+	font-weight: 500;
+	letter-spacing: 0.04em;
+	white-space: nowrap;
+	color: var(--ward);
+	background: var(--iodine);
+	border-radius: 2px;
+	pointer-events: none;
+}

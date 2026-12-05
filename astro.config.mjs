@@ -39,7 +39,11 @@ export default defineConfig({
 				ThemeSelect: './src/components/ThemeSelect.astro',
 				MobileMenuFooter: './src/components/MobileMenuFooter.astro',
 			},
-			head: [{ tag: 'meta', attrs: { name: 'theme-color', content: '#171b1d' } }],
+			head: [
+				{ tag: 'meta', attrs: { name: 'theme-color', content: '#171b1d' } },
+				// Tapping a heading's link icon also copies the link to that section
+				{ tag: 'script', content: "const copied={ru:'Ссылка скопирована',lv:'Saite nokopēta',lt:'Nuoroda nukopijuota',hu:'Link másolva',es:'Enlace copiado',ko:'링크 복사됨'};document.addEventListener('click',(e)=>{const a=e.target.closest&&e.target.closest('.sl-anchor-link');if(!a||!navigator.clipboard)return;navigator.clipboard.writeText(a.href).then(()=>{a.dataset.copied=copied[document.documentElement.lang]||'Link copied';clearTimeout(a._t);a._t=setTimeout(()=>delete a.dataset.copied,1600);}).catch(()=>{});});" },
+			],
 			// One sidebar group per folder in src/content/docs. Page order: `sidebar.order` in each page.
 			sidebar: [
 				group('alliance', 'Alliance', { ru: 'Альянс', lv: 'Alianse', lt: 'Aljansas', hu: 'Szövetség', es: 'Alianza', ko: '연맹' }),
