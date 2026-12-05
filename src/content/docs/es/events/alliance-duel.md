@@ -58,11 +58,32 @@ Cada semana nuestra alianza se enfrenta a otra alianza. De **lunes a sábado** c
 **Usa hoy:** UR Caravans, UR Covert Operations y aceleradores de todo tipo (construcción, investigación, entrenamiento, curación).
 
 - Ataca a los jugadores de la **alianza rival**. Dan muchos más puntos que cualquier otro.
-- **Golpea casillas.** Atacar tropas en las casillas del mapa no gasta energía y siempre mata tropas.
 - Mejora tu equipo después del reinicio para puntuar también en el evento de equipo. Mira [Equipo](/es/heroes/gear/).
-- **Pon un escudo cuando termines de atacar.** La alianza rival también nos ataca hoy. Atacar te da War Frenzy, que quita tu escudo y no te deja poner otro hasta que se acaba.
 - **Hoy no envíes tropas a recolectar.** Atacan a las tropas que están en el mapa, y el escudo no las protege.
 - Respeta nuestras [reglas del servidor 302](/es/alliance/rules/).
+
+### Antes de empezar
+
+- **Guarda en marcadores un lugar seguro sin alianzas cerca.** Los atacantes van a donde hay muchos Sanctuary juntos, así que es poco probable que alguien visite un lugar lejos de las alianzas. Es aún mejor si justo al lado del tuyo hay algunos Sanctuary sin alianza. Ocupan el espacio a tu alrededor, así que es más difícil que alguien se teletransporte justo a tu lado y te ataque antes de que estés listo. Puede estar en cualquier servidor.
+- Teletransportarte a otro servidor y volver es gratis.
+
+### Ataca Sanctuary
+
+- Ataca solo Sanctuary cercanos a tu nivel. Un nivel 20 no debería intentar atacar a un nivel 28. Los Sanctuary más grandes dan más puntos, así que elige el más grande que todavía puedas vencer.
+- Sé rápido, para que nadie tenga tiempo de devolverte el ataque.
+- Después de cada ataque, vuelve a nuestro servidor y luego sal de nuevo para el siguiente.
+- Nunca ataques el Sanctuary de una alianza en el servidor 302. Mira las [reglas de la alianza](/es/alliance/rules/).
+
+### Golpea casillas (puntos más seguros)
+
+- Atacar tropas en las casillas del mapa no gasta energía y siempre mata tropas.
+- Busca casillas donde otros jugadores estén recolectando. Primero revisa el Sanctuary del recolector para asegurarte de que puedes ganar.
+- No te quedes fuera mucho tiempo. Golpea unas 3 casillas y vuelve a nuestro servidor antes de que los jugadores de otros servidores vayan a por ti.
+
+### Cuando termines
+
+- **Pon un escudo.** La alianza rival también nos ataca hoy.
+- Atacar te da War Frenzy, que quita tu escudo y no te deja poner otro hasta que se acaba. Ve a tu lugar seguro guardado en marcadores, espera allí hasta que se acabe War Frenzy y pon el escudo enseguida.
 
 :::caution[Héroes en las murallas]
 Los héroes en las murallas defienden tu ciudad durante el asalto. Si tu ciudad es débil, plantéate quitarlos antes del asalto. Los jugadores más fuertes pueden dejarlos.

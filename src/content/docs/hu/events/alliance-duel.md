@@ -58,11 +58,32 @@ A szövetségünk minden héten kap egy ellenfelet. **Hétfőtől szombatig** mi
 **Ma használd:** UR Caravans, UR Covert Operations és mindenféle gyorsító (építési, kutatási, kiképzési, gyógyítási).
 
 - Támadd az **ellenfél szövetség** játékosait. Sokkal több pontot adnak, mint bárki más.
-- **Üss mezőket.** A térképmezőkön lévő csapatok megtámadása nem kerül állóképességbe, és mindig öl csapatot.
 - A reset után fejleszd a felszerelésedet, hogy a felszerelés-eseményben is pontot szerezz. Lásd: [Felszerelés](/hu/heroes/gear/).
-- **Kapcsolj pajzsot, ha végeztél a támadással.** Ma az ellenfél szövetség is támad minket. A támadás War Frenzyt ad, ami leveszi a pajzsodat, és amíg tart, nem kapcsolhatsz újat.
 - **Ma ne küldd ki a csapataidat gyűjteni.** A térképen lévő csapatokat megtámadják, és a pajzs nem védi őket.
 - Tartsd be a [302-es szerverre vonatkozó szabályainkat](/hu/alliance/rules/).
+
+### Mielőtt elkezded
+
+- **Ments el könyvjelzőként egy biztonságos helyet, ahol nincs a közelben szövetség.** A támadók oda mennek, ahol sok Sanctuary van egymáshoz közel, így egy szövetségektől távoli helyre valószínűleg senki sem néz be. Még jobb, ha közvetlenül melletted néhány szövetség nélküli Sanctuary áll. Ezek elfoglalják a helyet körülötted, így nehezebb valakinek közvetlenül melléd teleportálni és megtámadni, mielőtt felkészülnél. Bármelyik szerveren lehet.
+- A teleportálás egy másik szerverre és vissza ingyenes.
+
+### Sanctuaryk támadása
+
+- Csak a saját szintedhez közeli Sanctuaryket támadd. Egy 20-as szintű játékos ne próbáljon megtámadni egy 28-ast. A nagyobb Sanctuaryk több pontot adnak, ezért a legnagyobbat válaszd, amit még le tudsz győzni.
+- Légy gyors, hogy senkinek ne legyen ideje visszatámadni.
+- Minden támadás után gyere vissza a szerverünkre, aztán indulj újra a következőre.
+- Soha ne támadd meg egy szövetség Sanctuaryjét a 302-es szerveren. Lásd: [szövetségi szabályok](/hu/alliance/rules/).
+
+### Mezők ütése (biztosabb pontok)
+
+- A térképmezőkön lévő csapatok megtámadása nem kerül állóképességbe, és mindig öl csapatot.
+- Keress olyan mezőket, ahol más játékosok gyűjtenek. Előbb nézd meg a gyűjtő Sanctuaryjét, hogy biztosan nyerj.
+- Ne maradj kint sokáig. Üss körülbelül 3 mezőt, aztán gyere vissza a szerverünkre, mielőtt más szerverek játékosai rád támadnak.
+
+### Ha végeztél
+
+- **Kapcsolj pajzsot.** Ma az ellenfél szövetség is támad minket.
+- A támadás War Frenzyt ad, ami leveszi a pajzsodat, és amíg tart, nem kapcsolhatsz újat. Menj a könyvjelzőbe mentett biztonságos helyre, várd ott meg, amíg a War Frenzy lejár, és azonnal kapcsolj pajzsot.
 
 :::caution[Hősök a falakon]
 A falakon lévő hősök védik a városodat a portyázás alatt. Ha gyenge a városod, fontold meg, hogy a portyázás előtt leveszed őket. Az erősebb játékosok rajta hagyhatják őket.

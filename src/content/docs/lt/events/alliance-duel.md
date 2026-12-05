@@ -58,11 +58,32 @@ Kiekvieną savaitę mūsų aljansas gauna varžovą. Nuo **pirmadienio iki šeš
 **Naudokite šiandien:** UR Caravans, UR Covert Operations ir visų rūšių pagreitinimus (statybos, tyrimų, treniruotės, gydymo).
 
 - Pulkite **varžovų aljanso** žaidėjus. Jie duoda daug daugiau taškų nei bet kas kitas.
-- **Muškite langelius.** Puolant karius žemėlapio langeliuose ištvermė nenaudojama, ir kariai visada žūsta.
 - Po atstatymo tobulinkite ekipuotę, kad gautumėte taškų ir ekipuotės renginyje. Žr. [Ekipuotė](/lt/heroes/gear/).
-- **Įjunkite skydą, kai baigsite pulti.** Šiandien varžovų aljansas puola ir mus. Puolimas duoda War Frenzy, kuris nuima skydą ir neleidžia įjungti naujo, kol nesibaigia.
 - **Šiandien nesiųskite karių rinkti išteklių.** Žemėlapyje esančius karius puola, o skydas jų neapsaugo.
 - Laikykitės mūsų [serverio 302 taisyklių](/lt/alliance/rules/).
+
+### Prieš pradėdami
+
+- **Išsaugokite žymelėse saugią vietą, šalia kurios nėra aljansų.** Puolėjai eina ten, kur daug Sanctuary yra arti vienas kito, todėl vietos toli nuo aljansų greičiausiai niekas neaplankys. Dar geriau, jei visai šalia jūsų yra keli Sanctuary be aljanso. Jie užima vietą aplink jus, todėl kam nors sunkiau teleportuotis tiesiai šalia jūsų ir užpulti, kol nesate pasiruošę. Ji gali būti bet kuriame serveryje.
+- Teleportuotis į kitą serverį ir atgal nemokama.
+
+### Pulkite Sanctuary
+
+- Pulkite tik Sanctuary, kurių lygis artimas jūsų lygiui. 20 lygio žaidėjas neturėtų bandyti pulti 28 lygio. Didesni Sanctuary duoda daugiau taškų, todėl rinkitės didžiausią, kurį dar galite nugalėti.
+- Veikite greitai, kad niekas nespėtų jūsų užpulti atgal.
+- Po kiekvieno puolimo grįžkite į mūsų serverį, tada vėl eikite į kitą puolimą.
+- Niekada nepulkite aljanso Sanctuary serveryje 302. Žr. [aljanso taisykles](/lt/alliance/rules/).
+
+### Muškite langelius (patikimesni taškai)
+
+- Puolant karius žemėlapio langeliuose ištvermė nenaudojama, ir kariai visada žūsta.
+- Ieškokite langelių, kuriuose kiti žaidėjai renka išteklius. Pirmiausia patikrinkite rinkėjo Sanctuary, kad įsitikintumėte, jog laimėsite.
+- Neužsibūkite. Muškite apie 3 langelius ir grįžkite į mūsų serverį, kol jūsų nepuola kitų serverių žaidėjai.
+
+### Kai baigsite
+
+- **Įjunkite skydą.** Šiandien varžovų aljansas puola ir mus.
+- Puolimas duoda War Frenzy, kuris nuima skydą ir neleidžia įjungti naujo, kol nesibaigia. Eikite į žymelėse išsaugotą saugią vietą, palaukite ten, kol War Frenzy baigsis, ir iškart įjunkite skydą.
 
 :::caution[Herojai ant sienų]
 Herojai ant sienų gina miestą reido metu. Jei jūsų miestas silpnas, apsvarstykite, ar nenuimti jų prieš reidą. Stipresni žaidėjai gali juos palikti.

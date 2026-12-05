@@ -58,11 +58,32 @@ Every week our alliance is matched against another alliance. From **Monday to Sa
 **Use today:** UR Caravans, UR Covert Operations, and speedups of every kind (construction, research, training, healing).
 
 - Attack players of the **matched alliance**. They give far more points than anyone else.
-- **Hit tiles.** Attacking troops on map tiles costs no stamina and always kills troops.
 - Upgrade your gear after the reset to also score in the gear event. See [Gear](/heroes/gear/).
-- **Put up a shield when you're done attacking.** The enemy alliance attacks us today too. Attacking gives you War Frenzy, which removes your shield and stops you from putting up a new one until it wears off.
 - **Don't send troops gathering today.** Troops out on the map get attacked, and a shield doesn't protect them.
 - Follow our [server 302 rules](/alliance/rules/).
+
+### Before you start
+
+- **Bookmark a safe spot with no alliances nearby.** Attackers go where there are many Sanctuaries close together, so a spot away from alliances is unlikely to get visited. It's even better if a few Sanctuaries without an alliance sit right next to yours. They take up the space around you, so it's harder for someone to teleport right next to you and attack before you're ready. It can be on any server.
+- Teleporting to another server and back is free.
+
+### Attack Sanctuaries
+
+- Only attack Sanctuaries close to your own level. A level 20 shouldn't try to attack a level 28. Bigger Sanctuaries give more points, so go for the biggest one you can still beat.
+- Be quick, so nobody has time to attack you back.
+- After each attack, come back to our server, then go out again for the next one.
+- Never attack an alliance's Sanctuary on server 302. See the [alliance rules](/alliance/rules/).
+
+### Hit tiles (safer points)
+
+- Attacking troops on map tiles costs no stamina and always kills troops.
+- Look for tiles where other players are gathering. Check the gatherer's Sanctuary first to make sure you can win.
+- Don't stay out long. Hit about 3 tiles, then come back to our server before players from other servers come after you.
+
+### When you're done
+
+- **Put up a shield.** The enemy alliance attacks us today too.
+- Attacking gives you War Frenzy, which removes your shield and stops you from putting up a new one until it wears off. Go to your bookmarked safe spot, wait there until War Frenzy wears off, then put your shield up right away.
 
 :::caution[Heroes on the walls]
 Heroes on your walls defend your city during the raid. If your city is weak, think about taking them off before the raid. Stronger players can leave them on.
